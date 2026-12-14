@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 5 | Full-text source in `sources/` folder |
-| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 8 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 6 | Cited but not in repo; unverified |
-| **Total** | **15** | |
+| **Total** | **19** | |
 
 > **Read before using any source (2026-12-13):**
 > - The T1 files are Maersk press releases. Three were captured in the built-in browser and **copied into the files by Claude**; the Q1 release (#12) was captured by Perplexity. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
@@ -94,6 +94,10 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-----------|--------------|------------|----------|
 | 4 | "Digital transformation reshapes Maersk from shipping giant to global logistics integrator" (interview with CFO Patrick Jany) | T2 | 2025-05-20 | Deloitte Denmark | INTERESTED — consultancy thought-leadership content built around a Maersk executive; Deloitte promotes its CFO programme alongside | `reports/deloitte-jany-digital-transformation-notes-2025-05-20.md` (paraphrased notes) | Three-phase digital transformation (platform rebuild done; deployment ongoing; scaling integrated experiences begun); "happy flow" process lesson; GenAI customer-service tool; AI cash forecasting; 13 logistics offerings; many small AI wins over one big bet |
 | 5 | "Maersk's Integrated Logistics Strategy Is Gaining Traction" | T2 | 2026-04-29 | Logistics Viewpoints (ARC Advisory Group) | INDEPENDENT of Maersk; ARC sells supply-chain technology research, which may colour the coordination-technology framing | `reports/logistics-viewpoints-integrated-strategy-notes-2026-04-29.md` (paraphrased notes) | Structure now credible; hard part is making ocean, terminals, inland, warehousing, air, customs act as one system; disruption is the real test; goal is revenue quality and switching costs |
+| 16 | Alphaliner fleet ranking 10 Nov 2026, via trans.info — notes in `industry/alphaliner-ranking-via-transinfo-notes-2026-11.md` | T2 | 2026-11 | trans.info (Alphaliner data) | staff | INDEPENDENT | Carrier capacity and shares (MSC 21.5%, Maersk 13.5%, CMA CGM 12.9%, COSCO 10.7%, Hapag-Lloyd 6.9%); top-10 85%; orderbook 15.12m TEU (~44% of fleet); Drewry fleet-growth forecasts 2027–29 |
+| 17 | UNCTAD press release on Review of Maritime Transport 2026 — notes in `industry/unctad-rmt-2026-press-release-notes-2026-11-26.md` | T2 | 2026-11-26 | UNCTAD | — | INDEPENDENT — UN body | Seaborne trade 12.3bn tons in 2025 (+1.9%); zero growth 2026; containerized trade +3.3% 2026; Hormuz traffic down ~95% by early March; spot rates more than doubled Jan–Aug 2026 |
+| 18 | Armstrong & Associates Top 25 Freight Forwarders 2026, via SupplyChain247 — notes in `industry/armstrong-forwarder-ranking-search-notes-2026.md` | T2 (search snippets only) | 2026 | SupplyChain247 / Logistics Management | — | INDEPENDENT | K+N and DSV tied first; 2025 revenue DSV $37.4bn, DHL $35.5bn, K+N $33.8bn; DSV's acquisitions (UTi, Panalpina, Agility GIL, DB Schenker). Unverified against full page |
+| 19 | Alphaliner on MSC passing 20% share and Maersk's fleet cap, via The Loadstar — notes in `industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md` | T2 (search snippet only) | 2026 | The Loadstar | — | INDEPENDENT | Maersk share 13.7%, lowest in ~20 years; deliberate fleet cap ~4.1–4.3m TEU from early 2024. Conflicts with #16 fleet size; unverified |
 
 ---
 

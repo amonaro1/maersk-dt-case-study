@@ -2,7 +2,7 @@
 
 **Case package:** A.P. Møller – Mærsk A/S (Maersk) | Protagonist: Vincent Clerc, Chief Executive Officer
 **Course:** ITEC-617, Kogod School of Business, American University, Fall 2026
-**Compiled:** December 14, 2026 (updated with source [15]), from the sources registered in `sources/Source_Registry.md`
+**Compiled:** December 14, 2026 (updated with sources [15]–[19]), from the sources registered in `sources/Source_Registry.md`
 
 ---
 
@@ -265,7 +265,26 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | D59a | Clerc: with Maersk since / CEO since | 1998 / January 2023 | — | [15] |
 | D59 | Workforce / customers / countries | 100,000+ / 100,000+ / almost 130 | 2026 | [3] |
 
-### 3e. Digital-program indicators (company account, May 2025)
+### 3e. Industry and competitors
+
+| # | Data point | Value | Date | Source |
+|---|---|---|---|---|
+| D65 | Seaborne trade volume | 12.3bn tons, +1.9% | 2025 | [17] (notes) |
+| D66 | Projected growth: total maritime trade / containerized trade | 0% / +3.3% | 2026 | [17] (notes) |
+| D67 | Container spot rates | more than doubled, January–August | 2026 | [17] (notes) |
+| D68 | Strait of Hormuz traffic (gross tonnage) | down ~95% by early March | 2026 | [17] (notes) |
+| D69 | Share of global container fleet capacity: MSC / Maersk / CMA CGM / COSCO / Hapag-Lloyd | 21.5% / 13.5% / 12.9% / 10.7% / 6.9% | Nov 10, 2026 | [16] (notes, Alphaliner) |
+| D70 | Fleet capacity: MSC / Maersk / CMA CGM / COSCO / Hapag-Lloyd | 7.48m / 4.71m / 4.48m / 3.70m / 2.41m TEU; MSC ~2.77m TEU larger than Maersk | Nov 10, 2026 | [16] (notes) |
+| D71 | Top-10 / top-5 carriers' share of capacity | ~85% / 65.5% | Nov 2026 | [16] (notes) |
+| D72 | Implied global container fleet | ~35m TEU *(calculated: 7.48m ÷ 21.5%)* | Nov 2026 | [16] |
+| D73 | Global orderbook | ~15.1m TEU, ~44% of fleet | end Oct 2026 | [16] (notes) |
+| D74 | Orderbooks: MSC / COSCO / Maersk / CMA CGM | ~3.38m / ~1.87m / ~1.80m / ~1.68m TEU | Nov 2026 | [16] (notes) |
+| D75 | Drewry fleet-growth forecast | 8.8% / 12.1% / 10% | 2027 / 2028 / 2029 | [16] (notes) |
+| D76 | Maersk fleet cap / market share low | ~4.1–4.3m TEU from early 2024 / 13.7% | 2024–2026 | [19] (search snippet; conflicts with D70) |
+| D77 | Forwarder 2025 revenue: DSV / DHL / Kuehne+Nagel | $37.4bn / $35.5bn / $33.8bn | 2025 | [18] (search snippets; unverified) |
+| D78 | DSV forwarder rank | 10th in 2010 → tied first after UTi, Panalpina, Agility GIL and DB Schenker acquisitions | 2010–2026 | [18] (search snippets; unverified) |
+
+### 3f. Digital-program indicators (company account, May 2025)
 
 | # | Data point | Value | Source |
 |---|---|---|---|
@@ -275,7 +294,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | D63 | Container vessels / terminals | 700+ / 65 in 36 countries | [4] (paraphrase) |
 | D64 | Warehousing | 7 million+ m² at 450+ locations | [4] (paraphrase) |
 
-### 3f. Discrepancies and data caveats
+### 3g. Discrepancies and data caveats
 
 | Issue | Handling |
 |---|---|
@@ -286,6 +305,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | Bernstein's 10% growth target comes from a search snippet only | Reported as unverified |
 | No source explains the June 29 guidance revision | Taken from later releases' tables |
 | Q3 2026 EBIT for L&S and Terminals is not stated in the release | Left blank; requires the Q3 interim report [11] |
+| Alphaliner via The Loadstar reports a Maersk fleet cap of 4.1–4.3m TEU [19], but the November ranking shows 4.71m TEU [16] | Both reported; not reconciled |
 
 ---
 
@@ -335,7 +355,7 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 *Description:* Q3 2026 results, the most recent source in the package. Contains the latest guidance ($8.0–8.5bn EBIT), the full guidance history, market conditions (typhoons, congestion, SCFI), the 26-vessel order, and Clerc's statement linking demand to AI infrastructure. Company source.
 
 **[12]** A.P. Moller – Maersk. *Maersk delivered volume growth across all businesses in Q1.* Press release, May 7, 2026. https://www.maersk.com/news/articles/2026/05/07/maersk-delivered-volume-growth-across-all-businesses-in-q1. Accessed December 13, 2026 (captured with Perplexity; seven passages checked against the live page). File: `sources/financial/maersk-q1-2026-results-release-2026-05-07.md`.
-*Description:* Q1 2026 results; first mention of the Middle East conflict, guidance maintained, 8-vessel order, terminal investments in Brazil, Vietnam, Mexico, Saudi Arabia and Germany, World Gateway II. Company source. Its segment comparisons contain internal inconsistencies (see 3f).
+*Description:* Q1 2026 results; first mention of the Middle East conflict, guidance maintained, 8-vessel order, terminal investments in Brazil, Vietnam, Mexico, Saudi Arabia and Germany, World Gateway II. Company source. Its segment comparisons contain internal inconsistencies (see 3g).
 
 **[15]** A.P. Moller – Maersk. *Vincent Clerc* (Executive Leadership Team profile). Undated web page. https://www.maersk.com/about/executive-leadership-team/vincent-clerc. Accessed December 14, 2026. File: `sources/other/maersk-clerc-leadership-profile-accessed-2026-12-14.md`.
 *Description:* Maersk's official profile of its CEO: with the company since 1998, CEO since January 2023, Chief Commercial Officer 2015–2019, and CEO of Ocean & Logistics 2019–2022 leading the transformation to become the integrator of container logistics. Company source. Further biographical details (nationality, education) appear only in search snippets of a linked PDF and are not used.
@@ -354,6 +374,20 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 **[7]** Whiteman, Alexander. *Commercial risk to Maersk from its integrator strategy is 'too high'.* The Loadstar, March 8, 2024. https://theloadstar.com/commercial-risk-to-maersk-from-its-integrator-strategy-is-too-high/. Accessed December 13, 2026 (paywalled; only the opening was readable). Notes: `sources/news/loadstar-bernstein-integrator-risk-notes-2024-03-08.md`.
 *Description:* Reports investment bank Bernstein's critique of the integrator strategy and the $8bn+ acquisition spend. The clearest named critic in the package; sell-side analysts are an interested party.
 
+### Industry and competitor sources (notes held; may not be quoted)
+
+**[16]** trans.info. *10 carriers control 85% of container capacity. MSC leads.* November 2026, reporting Alphaliner data as of November 10, 2026. https://trans.info/en/ten-shipowners-control-85-per-cent-of-the-market-msc-is-pulling-away-from-its-rivals-whilst-orders-are-breaking-records-513796. Accessed December 14, 2026. Notes: `sources/industry/alphaliner-ranking-via-transinfo-notes-2026-11.md`.
+*Description:* Carrier fleet capacities, market shares and orderbooks, plus Drewry's fleet-growth forecast. Independent trade publication relaying third-party data.
+
+**[17]** UN Trade and Development (UNCTAD). *Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty.* Press release on the Review of Maritime Transport 2026, November 26, 2026. https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty. Accessed December 14, 2026. Notes: `sources/industry/unctad-rmt-2026-press-release-notes-2026-11-26.md`.
+*Description:* Global seaborne and containerized trade volumes and forecasts, the impact of the Strait of Hormuz and Red Sea disruptions, and freight-rate trends. Independent UN source.
+
+**[18]** SupplyChain247 / Logistics Management. *Ranking the Top 25 Freight Forwarders: Kuehne+Nagel, DSV Top the List.* 2026, reporting Armstrong & Associates' 2026 ranking. https://www.supplychain247.com/article/ranking-the-top-25-freight-forwarders/dsv. Accessed via search results December 14, 2026. Notes: `sources/industry/armstrong-forwarder-ranking-search-notes-2026.md`.
+*Description:* Largest freight forwarders by revenue and volume, and DSV's acquisition-led growth. Figures taken from search snippets and not yet checked against the full page.
+
+**[19]** The Loadstar. *MSC becomes first carrier to break 20% global market share barrier.* 2026, reporting Alphaliner. https://theloadstar.com/msc-becomes-first-carrier-to-break-20-global-market-share-barrier/. Accessed via search results December 14, 2026. Notes: `sources/industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md`.
+*Description:* Alphaliner's account of Maersk's deliberate fleet cap and declining market share. Search snippet only; its fleet-cap figure conflicts with [16].
+
 ### Identified but not obtained (not used for any claim)
 
 **[8]** Maersk Q4 2025 earnings call, February 5, 2026. Investor relations: https://investor.maersk.com/. *Description:* Webcast with the CEO and CFO answering analysts; Maersk does not post a transcript. Needed to quote Clerc's L&S remarks directly.
@@ -366,4 +400,4 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 
 **[13]** Lloyd's List. *Maersk faces "crunch year" for integrator strategy.* Date and URL not recorded; paywalled. *Description:* Trade-press analysis framing the downturn as a test of the strategy.
 
-**[14]** The Maritime Executive. *Maersk Predicts Difficult Times for Industry After a Strong Performance in 2025.* February 5, 2026. https://maritime-executive.com/article/maersk-predicts-difficult-times-for-industry-after-a-strong-performance-in. *Description:* Coverage of the February outlook. Its reported guidance range conflicts with Maersk's own figures (see 3f).
+**[14]** The Maritime Executive. *Maersk Predicts Difficult Times for Industry After a Strong Performance in 2025.* February 5, 2026. https://maritime-executive.com/article/maersk-predicts-difficult-times-for-industry-after-a-strong-performance-in. *Description:* Coverage of the February outlook. Its reported guidance range conflicts with Maersk's own figures (see 3g).

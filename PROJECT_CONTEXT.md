@@ -15,14 +15,14 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 **Phase**: First drafts complete — ready for independent verification
 
 **Documents** (required by the assignment, in writing order):
-- [x] Additional Sources — second draft (~4,360 words; range 3,000–5,000)
+- [x] Additional Sources — third draft (~4,900 words; range 3,000–5,000)
 - [x] Main Case — second draft (~2,180 words; range 1,500–3,000)
-- [x] Technical Supplement — first draft (~1,030 words; range 500–1,500)
+- [x] Technical Supplement — second draft (~1,170 words; range 500–1,500)
 - Teaching Note — optional; not in required list
 
 ## Source Quality
 
-**Source Registry**: 15 sources (T1: 5 | T2: 4 | T3: 6) — registered 2026-12-13
+**Source Registry**: 19 sources (T1: 5 | T2: 8 | T3: 6) — registered 2026-12-13
 **Last Assessment**: None (next step: assess-sources)
 
 ## Verification Debt
@@ -44,6 +44,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Author review of the three drafts (framing: deploying the 2026 windfall)
+1. Author picks Main Case opening (A/B/C) and section-by-section revision continues; add 4–6 discussion questions
 2. Obtain Q4 2025 call transcript and annual report to clear VD-001/002/007
 3. Independent verification pass (fresh session, not the authoring session)

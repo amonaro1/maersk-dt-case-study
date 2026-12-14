@@ -2,68 +2,80 @@
 
 *ITEC-617, Kogod School of Business, American University — Fall 2026*
 
-*This supplement explains the industry economics, business model and technology concepts behind the case. Bracketed numbers refer to sources in the Additional Sources document. Definitions marked † are general industry knowledge, not drawn from a registered source; they are tracked as verification debt.*
+*This supplement explains the industry economics, competitive landscape and technology concepts behind the case. Bracketed numbers refer to the Bibliography in the Additional Sources document. Statements marked † are general industry knowledge rather than drawn from a registered source; they are tracked as verification debt (VD-006).*
 
 ---
 
-## 1. How Container Shipping Makes (and Loses) Money
+## 1. Industry Economics and Market Size
 
-Container lines run large fixed networks: ships, containers, port calls and schedules that cost roughly the same whether a vessel sails full or half-empty.† Revenue depends on two variables, volume and freight rate. Because costs are largely fixed in the short run, small changes in the rate produce large changes in profit.
+**Size of the market.** Seaborne trade reached 12.3 billion tons in 2025, up 1.9% [17]. UNCTAD projected zero growth in total maritime trade for 2026, but 3.3% growth in containerized trade, the segment Maersk serves [17]. Measured by ships, the market is concentrated: the ten largest container lines operate about 85% of global capacity, and the top five about 65.5% [16]. MSC's 7.48 million TEU equals 21.5% of the total, implying a global fleet of roughly 35 million TEU *(calculated)*. The registered sources give no dollar size for the container shipping or logistics markets.
 
-Maersk's own sensitivity tables make the point (Additional Sources, Section 3c). In February 2026, a $100 change in the average freight rate per forty-foot container (FFE) was expected to move full-year EBIT by $1.3 billion, while a change of 100,000 FFE in volume would move it by only $0.01 billion [1]. Rates, not volumes, drive the results.
+**Why earnings swing.** Container lines run large networks whose costs change little whether a ship sails full or half-empty.† Revenue depends on volume and on the freight rate, and because costs are largely fixed in the short run, small rate changes produce large profit changes. Maersk's own estimate in February 2026: a $100 change in the freight rate per forty-foot container (FFE) would move full-year EBIT by $1.3 billion, while 100,000 FFE more or less volume would move it by only $0.01 billion [1] (Additional Sources, Section 3c).
 
-Rates are set by the balance of ship capacity and cargo demand. Two forces dominated 2025–2026:
+**Supply versus demand.** Rates follow the balance of ship capacity and cargo:
 
-- **Overcapacity.** New vessel deliveries pushed supply ahead of demand, which Maersk blamed for falling rates in 2025 and for its cautious 2026 outlook [1, 12].
-- **Disruption absorbs capacity.** When ships must take longer routes or wait outside congested ports, the same fleet carries less cargo per week, and effective supply shrinks.† In 2026, disruption in the Strait of Hormuz and severe port congestion did exactly that: peak global port waiting times reached 16.6 hours and spot rates rose 46% in one quarter [2, 3].
+- *Overcapacity.* New vessel deliveries outpaced demand in 2025; Maersk blamed lower rates on supply overcapacity [1]. The pipeline is large: the global orderbook stood at about 15.1 million TEU at the end of October 2026, almost 44% of the existing fleet, and Drewry forecasts fleet growth of 8.8% in 2027, 12.1% in 2028 and 10% in 2029 [16].
+- *Disruption absorbs capacity.* Longer routes and port queues mean the same ships carry less cargo per week [16, 17]. In 2026, Strait of Hormuz traffic fell by roughly 95% in gross tonnage by early March [17], and peak global port waiting times reached 16.6 hours in Q3 [3]. Container spot rates more than doubled between January and August 2026 [17].
 
-This is why the industry is cyclical and why a carrier's earnings can swing from loss to record profit within a year.
+The tension for any carrier is that the disruptions which lifted 2026 profits are temporary, while the new ships are not. If routes normalize just as deliveries peak, rates could fall sharply [16].
 
-## 2. Key Measures
+## 2. Competitive Landscape
 
-| Term | Meaning |
-|---|---|
-| **TEU / FFE** | Twenty-foot equivalent unit / forty-foot equivalent unit, standard measures of container capacity and volume. One FFE equals two TEU.† Maersk's 2026 vessel orders were 18,600 TEU ships [12, 3]. |
-| **Spot vs. contract rates** | Spot rates are prices for immediate shipments; contract rates are agreed for a period, often a year.† A carrier's exposure to spot rates determines how quickly market moves reach its results. |
-| **SCFI** | Shanghai Containerised Freight Index, a widely used index of spot rates for exports from Shanghai.† Maersk cited it for the 46% rise in Q3 2026 [3]. |
-| **Utilisation** | Share of available vessel (or terminal) capacity that is used. Maersk's Ocean utilisation was 96% in each of the first three quarters of 2026 [12, 2, 3]. |
-| **Bunker** | Ship fuel. Fuel surcharges (Maersk's releases refer to "BAF" and "FFF" coverage) pass part of fuel-price changes to customers [1, 3].† |
-| **EBIT margin** | Earnings before interest and taxes as a share of revenue; the measure Maersk uses for segment profitability targets. |
-| **Underlying EBIT** | EBIT adjusted for items management considers non-recurring; Maersk's guidance is stated on this basis [1].† |
-| **Free cash flow** | Cash from operations after capital expenditure; for Maersk, swung from a guided floor of –$3.0bn in February to more than $3.0bn in November 2026 [1, 3]. |
+### Container carriers
+
+| Rank | Carrier | Fleet (TEU) | Share | Orderbook (TEU) |
+|---|---|---|---|---|
+| 1 | MSC | 7.48m | 21.5% | ~3.38m |
+| 2 | Maersk | 4.71m | 13.5% | ~1.80m |
+| 3 | CMA CGM | 4.48m | 12.9% | ~1.68m |
+| 4 | COSCO | 3.70m | 10.7% | ~1.87m |
+| 5 | Hapag-Lloyd | 2.41m | 6.9% | not stated |
+
+Source: Alphaliner data as of November 10, 2026, via trans.info [16]. Shares measure operated fleet capacity, not cargo carried or revenue.
+
+**Two strategies.** MSC has chosen scale in ships: its fleet is about 2.77 million TEU larger than Maersk's, and its orderbook equals 45% of its current fleet [16]. Maersk chose a different path. According to Alphaliner, as reported by The Loadstar, Maersk deliberately capped its fleet from early 2024, and its share fell to about 13.7%, its lowest in some 20 years [19]. (That reported cap of 4.1–4.3 million TEU does not match the 4.71 million TEU in the November ranking; the difference is unreconciled.) Maersk put its capital into logistics and terminals instead, which is the integrator bet.
+
+### Logistics and freight forwarding
+
+Maersk's L&S business competes with large freight forwarders that do not own ships. In Armstrong & Associates' 2026 ranking, Kuehne+Nagel and DSV tied for first, followed by DHL, Sinotrans and Nippon Express [18]. Their 2025 revenue ran from $33.8 billion (Kuehne+Nagel) to $37.4 billion (DSV) [18]. DSV rose from 10th place in 2010 through acquisitions, most recently DB Schenker [18]. These figures come from search snippets and have not been checked against the full ranking.
+
+**Why it matters.** Forwarders are also major buyers of ocean freight, so a carrier that competes with them in logistics risks selling ship space to its own rivals.† Bernstein judged the commercial risk of Maersk's strategy too high [7].
 
 ## 3. The Integrator Business Model
-
-A traditional container line sells port-to-port transport. Freight forwarders, trucking firms, warehouse operators and customs brokers handle the rest, so a shipper may deal with many providers for one shipment.† An **integrator** sells the whole chain.
-
-Maersk organises this through three segments [1]:
 
 | Segment | What it does | Economics |
 |---|---|---|
 | **Ocean** | Container shipping network | Asset-heavy, highly cyclical, rate-driven |
-| **Logistics & Services** | Landside (inland transport, drayage, depots, customs), Forwarding (air, LCL, project cargo), Solutions (supply-chain management, e-commerce, warehousing) [6] | Lower margin than terminals, steadier, depends on customer relationships and systems |
-| **Terminals** | Port terminals operated by APM Terminals | Infrastructure-like; Maersk's adjusted Terminals EBIT margin was 32.5% in Q3 2026 [3] |
+| **Logistics & Services** | Landside (inland transport, depots, customs), Forwarding (air, LCL, project cargo), Solutions (supply-chain management, e-commerce, warehousing) [1, 6] | Thinner margins (5.8% in Q3 2026) but steadier; depends on customer relationships and systems [3] |
+| **Terminals** | Port terminals run by APM Terminals | Infrastructure-like; adjusted EBIT margin 32.5% in Q3 2026 [3] |
 
-**The argument for integration:** customers get one provider, one data view and fewer hand-offs; the provider earns more per customer and makes relationships harder to switch, reducing exposure to the freight cycle [5].
+The promise is one provider, one data view and fewer hand-offs for the customer, and stickier relationships with less exposure to the freight cycle for Maersk [5].
 
-**The argument against:** forwarding and logistics are fragmented, competitive businesses, and a carrier competes with forwarders that are also its customers.† Integration requires large acquisitions and complex system integration, and the margins are thin. Bernstein judged the commercial risks too high [7].
+## 4. Technology Concepts
 
-**What 2026 adds:** L&S benefited from disruption by offering "landbridge" overland routes around the blocked Gulf sea lanes [2, 3]. That is integration's promise in action, but it is also growth that may fade when disruption does.
-
-## 4. Network Design
-
-Maersk launched a new **East-West network** in 2025 and reported more than 90% on-time arrivals on average [1]. The Loadstar attributed part of APM Terminals' 2025 growth to volumes from Gemini [6], Maersk's vessel-sharing cooperation with another carrier.<!-- VERIFY: Gemini partner identity (Hapag-Lloyd) not in registered sources (VD-005) --> Clerc credited the "flexible Ocean network" with lowering Ocean unit cost by 7% in Q1 2026 [12]. Reliability is a selling point for an integrator, because downstream services (warehousing, inland transport) depend on ships arriving when planned.
-
-## 5. Digital Concepts in the Case
-
-| Concept | Meaning in Maersk's context |
+| Concept | Meaning in this case |
 |---|---|
-| **Platform consolidation** | Replacing many legacy and acquired systems with one platform so services can share data. Jany described this as Phase 1, complete by May 2025 [4]. |
-| **Master data** | The core reference data (customers, locations, products) that every system relies on. Jany called cleaning it foundational [4]. |
-| ***Happy flow* vs. *unhappy flow*** | Maersk's terms for the intended workflow versus users working around a system. Jany said 80–90% of users can end up in the unhappy flow if systems ignore real processes [4]. |
-| **Human-in-the-loop GenAI** | AI drafts an output and a person approves it. Maersk's customer-service tool works this way [4]. |
-| **Decision coordination** | Linking decisions across services so that, for example, a ship delay automatically informs warehouse and inland plans. Frazer argued this is the next phase of integrated logistics [5]. |
+| **Platform consolidation** | Replacing many legacy and acquired systems with one platform so services share data; Phase 1 of Maersk's transformation, complete by May 2025 [4] |
+| **Master data** | Core reference data (customers, locations, products) that every system relies on; former CFO Jany called cleaning it foundational [4] |
+| ***Happy flow* / *unhappy flow*** | Maersk's terms for the intended workflow versus users working around a system; Jany said 80–90% of users can end up in the unhappy flow [4] |
+| **Human-in-the-loop AI** | AI drafts an output and a person approves it, as in Maersk's customer-service tool [4] |
+| **Decision coordination** | Linking decisions across services so a ship delay can automatically inform warehouse and trucking plans; argued to be the next phase of integrated logistics [5] |
+| **Landbridge** | Overland routes that replace a blocked sea leg; a 2026 growth driver for Maersk's Landside business [2] |
+| **Port digital systems** | UNCTAD urged ports to invest in digital systems and cybersecurity as congestion grows [17] |
 
-## 6. Gaps Students Should Note
+## 5. Glossary
 
-The registered sources contain no competitor financials, no market-share figures, and no independent data on Maersk's technology spending or results. All quotable sources are Maersk's own releases. Students comparing Maersk with rivals that did not pursue integration should treat any such comparison as outside this package's evidence.
+| Term | Definition |
+|---|---|
+| **TEU / FFE** | Twenty-foot / forty-foot equivalent unit, standard measures of container capacity; one FFE equals two TEU.† |
+| **Spot vs. contract rate** | Price for an immediate shipment vs. a rate agreed for a period, often a year.† |
+| **SCFI** | Shanghai Containerised Freight Index, a benchmark for spot rates out of Shanghai [3].† |
+| **Utilisation** | Share of vessel or terminal capacity in use; Maersk's Ocean utilisation was 96% in Q1–Q3 2026 [12, 2, 3]. |
+| **Orderbook** | Ships ordered but not yet delivered [16]. |
+| **Bunker / BAF** | Ship fuel / bunker adjustment factor, a surcharge passing fuel-cost changes to customers [1].† |
+| **Ton-miles** | Cargo weight multiplied by distance; rises when ships take longer routes [17]. |
+| **Freight forwarder** | Firm that arranges transport across carriers for shippers without operating the main vessels.† |
+| **LCL** | Less-than-container load: shipments that share a container [1, 6].† |
+| **Drayage** | Short-distance trucking of containers to and from ports.† |
+| **Underlying EBIT** | EBIT adjusted for items management treats as non-recurring; the basis of Maersk's guidance [1].† |
+| **Free cash flow** | Operating cash flow after capital expenditure.† |
