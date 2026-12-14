@@ -12,22 +12,22 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Setup Complete — Ready for Source Collection
+**Phase**: First drafts complete — ready for independent verification
 
 **Documents** (required by the assignment, in writing order):
-- [ ] Additional Sources — not started (target ~4,000 words; range 3,000–5,000)
-- [ ] Main Case — not started (target ~2,250 words; range 1,500–3,000)
-- [ ] Technical Supplement — not started (target ~1,000 words; range 500–1,500)
+- [x] Additional Sources — first draft (~4,300 words; range 3,000–5,000)
+- [x] Main Case — first draft (~2,190 words; range 1,500–3,000)
+- [x] Technical Supplement — first draft (~1,030 words; range 500–1,500)
 - Teaching Note — optional; not in required list
 
 ## Source Quality
 
-**Source Registry**: 14 sources (T1: 3 | T2: 4 | T3: 7) — registered 2026-12-13
+**Source Registry**: 14 sources (T1: 4 | T2: 4 | T3: 6) — registered 2026-12-13
 **Last Assessment**: None (next step: assess-sources)
 
 ## Verification Debt
 
-**Open Items**: 0
+**Open Items**: 7
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
@@ -44,6 +44,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Decide on topic framing given 2026's reversal
-2. Obtain priority T3 sources (annual report, call transcripts)
-3. Run `/assess-sources` to evaluate readiness
+1. Author review of the three drafts (framing: deploying the 2026 windfall)
+2. Obtain Q4 2025 call transcript and annual report to clear VD-001/002/007
+3. Independent verification pass (fresh session, not the authoring session)

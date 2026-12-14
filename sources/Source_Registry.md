@@ -12,13 +12,13 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 3 | Full-text source in `sources/` folder |
+| T1 — Primary | 4 | Full-text source in `sources/` folder |
 | T2 — Partial | 4 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 7 | Cited but not in repo; unverified |
+| T3 — Referenced | 6 | Cited but not in repo; unverified |
 | **Total** | **14** | |
 
 > **Read before using any source (2026-12-13):**
-> - The three T1 files are Maersk press releases captured from maersk.com in the built-in browser and **copied into the files by Claude**. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
+> - The T1 files are Maersk press releases. Three were captured in the built-in browser and **copied into the files by Claude**; the Q1 release (#12) was captured by Perplexity. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
 > - The four T2 files are **paraphrased notes**, not article text. Nothing in them may be quoted. Third-party articles were deliberately not copied in full because this repository will be made public at submission. To quote one, save it yourself (browser Print → Save as PDF into the same subfolder) and it can be re-registered as T1.
 > - T3 items are sources identified as needed but not yet obtained.
 
@@ -72,7 +72,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 3 | Maersk press release: "Maersk converts market opportunities into significantly higher earnings and raises full-year guidance" | T1 | 2026-11-05 | Results press release — VERBATIM (Claude-copied capture) | COMPANY — Maersk's own release | `financial/maersk-q3-2026-results-release-2026-11-05.md` | Q3 revenue $18.1bn (+27%), EBIT $3.3bn; 2026 EBIT guidance raised to $8.0–8.5bn; full guidance trail Feb→Nov; L&S revenue +13%, margin 5.8%; 26 dual-fuel vessels ordered; Clerc cites AI-infrastructure cargo demand |
 | 10 | Maersk Annual Report 2025 (PDF) | T3 | 2026-02-05 | Annual report | COMPANY | — not held. investor.maersk.com (shell access to that host is blocked in this workspace; download it in your browser and drop it into `financial/`) | Strategy, business model, segment targets, technology/digital disclosures, risk management |
 | 11 | Maersk Interim Report Q3 2026 (PDF) | T3 | 2026-11-05 | Interim report | COMPANY | — not held; same route as #10 | Segment detail behind #3, L&S subsegment figures |
-| 12 | Maersk press release, Q1 2026 results | T3 | 2026-05-07 | Results press release | COMPANY | — not captured yet (URL found: maersk.com/news/articles/2026/05/07/maersk-delivered-volume-growth-across-all-businesses-in-q1) | Q1 figures; first reaction to Middle East disruption |
+| 12 | Maersk press release: "Maersk delivered volume growth across all businesses in Q1" | T1 | 2026-05-07 | Results press release — VERBATIM (captured by Perplexity, added by author) | COMPANY — Maersk's own release | `financial/maersk-q1-2026-results-release-2026-05-07.md` | Q1 EBIT $340m, EBITDA $1.8bn; Ocean volume +9.3%, EBIT −$192m; L&S revenue +8.7%; 8 vessels ordered; World Gateway II; guidance maintained. 7 passages spot-checked against live page 2026-12-13, all matched. Maersk's own page has internally inconsistent segment comparisons (e.g., Ocean 'down from USD 743m in the previous quarter. Was USD -153 in Q4 2025') |
 
 ---
 

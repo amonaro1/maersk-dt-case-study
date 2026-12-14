@@ -6,12 +6,47 @@
 # a source or correction before publication.
 #
 # Statuses: unverified | verified | removed | flagged
-#
-# Example item:
-#   - claim: "Revenue grew 35% year-over-year"
-#     document: "Main Case"
-#     source_needed: "Q4 earnings report or 10-K filing"
-#     status: unverified
-#     date_added: "2026-02-23"
 last_updated: "2026-12-13"
-items: []
+items:
+  - id: VD-001
+    claim: "Maersk's transformation strategy began in 2016 under CEO Søren Skou (shipping/energy conglomerate to global logistics group)"
+    document: "Main Case (The Integrator Bet); Additional Sources (Exhibit 9)"
+    source_needed: "Annual report or dated article; currently a Lloyd's List search-result snippet only"
+    status: unverified
+    date_added: "2026-12-13"
+  - id: VD-002
+    claim: "Vincent Clerc became CEO in January 2023"
+    document: "Main Case (The Integrator Bet); Additional Sources (Exhibit 9)"
+    source_needed: "Maersk announcement or annual report; currently a search-result snippet only"
+    status: unverified
+    date_added: "2026-12-13"
+  - id: VD-003
+    claim: "Bernstein said Maersk was below L&S targets of 10% organic growth and 6% EBIT margin"
+    document: "Additional Sources (Exhibits 4, 8)"
+    source_needed: "Full text of Loadstar 2024-03-08 article (paywalled) or Bernstein note"
+    status: flagged
+    date_added: "2026-12-13"
+  - id: VD-004
+    claim: "Patrick Jany was succeeded as CFO from 1 January 2026"
+    document: "Additional Sources (Exhibit 6); Main Case calls him 'then-CFO'"
+    source_needed: "Maersk announcement of CFO change"
+    status: unverified
+    date_added: "2026-12-13"
+  - id: VD-005
+    claim: "Gemini is Maersk's vessel-sharing cooperation with another carrier (partner not named in registered sources)"
+    document: "Technical Supplement (Section 4)"
+    source_needed: "Maersk release on the Gemini Cooperation"
+    status: unverified
+    date_added: "2026-12-13"
+  - id: VD-006
+    claim: "Industry definitions and mechanics marked † (fixed-cost economics, disruption absorbing capacity, TEU/FFE, spot vs contract, SCFI, bunker surcharges, underlying EBIT, forwarder competition)"
+    document: "Technical Supplement"
+    source_needed: "Industry glossary or textbook source (e.g., UNCTAD Review of Maritime Transport)"
+    status: unverified
+    date_added: "2026-12-13"
+  - id: VD-007
+    claim: "Clerc told analysts on 2026-02-05 that L&S margin was below the 6% target and growth held back by middle mile and warehousing"
+    document: "Main Case; Additional Sources (Exhibit 4)"
+    source_needed: "Q4 2025 earnings-call transcript (#8); currently paraphrased from The Loadstar (#6, notes only)"
+    status: flagged
+    date_added: "2026-12-13"
