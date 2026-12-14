@@ -35,6 +35,7 @@ This is the first session; the repository had just been created from the starter
 | 9:17 PM | Chose protagonist and course | "The CEO"; "Fall 2026" | Vincent Clerc, CEO. ITEC-617, Kogod School of Business, American University, Fall 2026. |
 | 9:18 PM | Set session length and document lengths | "2 1/2 hours"; "Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000." | 150-minute session. Claude set targets at range midpoints (2,250 / 1,000 / 4,000) and kept the ranges in the config. |
 | 9:19 PM | Wrote setup files | — | Claude wrote `case-config.yaml` and `PROJECT_CONTEXT.md`, and dated `verification-debt.yaml`. Pushed to GitHub. |
+| 9:20 PM | Checked the required-documents setting | "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only." | Claude re-read the pushed file and confirmed the list already had exactly those three documents; no change was needed. |
 
 ### Where AI output was helpful
 
