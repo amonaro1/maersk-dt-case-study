@@ -2,7 +2,7 @@
 
 **Case package:** A.P. Møller – Mærsk A/S (Maersk) | Protagonist: Vincent Clerc, Chief Executive Officer
 **Course:** ITEC-617, Kogod School of Business, American University, Fall 2026
-**Compiled:** December 14, 2026, from the sources registered in `sources/Source_Registry.md`
+**Compiled:** December 14, 2026 (updated with source [15]), from the sources registered in `sources/Source_Registry.md`
 
 ---
 
@@ -18,7 +18,7 @@ The document has five parts:
 4. **Timeline** of key events
 5. **Bibliography** with URLs, dates and descriptions
 
-**What can be quoted.** Only four sources are held as full verbatim text: Maersk's results press releases for FY2025, Q1, Q2 and Q3 2026 [1, 12, 2, 3]. Every quotation in Section 2 comes from those four. The third-party sources [4, 5, 6, 7] are held as paraphrased notes because their full text was not saved; their views appear in Section 2 as clearly labelled paraphrases, **never in quotation marks**. Sources listed as "not obtained" in the Bibliography are not used for any claim.
+**What can be quoted.** Five sources are held as full verbatim text: Maersk's results press releases for FY2025, Q1, Q2 and Q3 2026 [1, 12, 2, 3] and Maersk's executive profile of Vincent Clerc [15]. Every quotation in Section 2 comes from those five. The third-party sources [4, 5, 6, 7] are held as paraphrased notes because their full text was not saved; their views appear in Section 2 as clearly labelled paraphrases, **never in quotation marks**. Sources listed as "not obtained" in the Bibliography are not used for any claim.
 
 **The evidence is weighted toward the company.** All quotable material is Maersk speaking about itself. The independent and critical views are available only in paraphrase. Readers should keep that imbalance in mind when judging whether the strategy is working.
 
@@ -58,12 +58,16 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 
 — Maersk (corporate description in each release), e.g. November 5, 2026 [3]
 
+> "Most recently, he has held the position of CEO of Ocean & Logistics (2019 – 2022), leading the enterprise-wide transformation to become the integrator of container logistics, and Chief Commercial Officer (2015 – 2019)."
+
+— Maersk (executive profile of Vincent Clerc), accessed December 14, 2026 [15]
+
 **Paraphrased views (not quotations):**
 - *Patrick Jany, then CFO, May 20, 2025 [4]:* Maersk has moved from an established shipping company to an integrator of logistics, in an industry he called fragmented and siloed, where technology is a key enabler.
 - *Bernstein (investment bank), as reported by Alexander Whiteman, The Loadstar, March 8, 2024 [7]:* Maersk's ambition to be the integrator of container logistics looks flawed.
 - *Jim Frazer, Logistics Viewpoints, April 29, 2026 [5]:* Maersk's integrated structure is now credible; Maersk is building around ocean, not moving away from it.
 
-**Note.** None of Clerc's four 2026 statements uses the word *integrator*. The February statement refers to "our strategy" without naming it.
+**Note.** None of Clerc's four 2026 statements uses the word *integrator*, although Maersk's profile of him credits him with leading the transformation to become "the integrator of container logistics" [15]. The February statement refers to "our strategy" without naming it.
 
 ### Theme B: Volatility and market conditions
 
@@ -258,6 +262,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | D56 | North Sea Terminal Bremerhaven, Germany | EUR 1bn with Eurogate; 3m → 4m TEU | Q1 2026 | [12] |
 | D57 | World Gateway II, Singapore | 1.1 million sq ft | Q1 2026 | [12] |
 | D58 | Acquisitions since 2020 | more than $8bn | as of Mar 2024 | [7] (paraphrase) |
+| D59a | Clerc: with Maersk since / CEO since | 1998 / January 2023 | — | [15] |
 | D59 | Workforce / customers / countries | 100,000+ / 100,000+ / almost 130 | 2026 | [3] |
 
 ### 3e. Digital-program indicators (company account, May 2025)
@@ -288,9 +293,12 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 
 | Date | Event | Source |
 |---|---|---|
+| 1998 | Vincent Clerc joins Maersk | [15] |
+| 2015–2019 | Clerc serves as Chief Commercial Officer | [15] |
 | 2016 | Strategy to turn Maersk from a shipping and energy conglomerate into a global logistics group set under CEO Søren Skou | *Unverified — search snippet only (VD-001)* |
+| 2019–2022 | Clerc is CEO of Ocean & Logistics, leading the transformation to become the integrator of container logistics | [15] |
 | 2020 onward | More than $8bn spent on logistics acquisitions | [7] |
-| Jan 2023 | Vincent Clerc becomes CEO | *Unverified — search snippet only (VD-002)* |
+| Jan 2023 | Vincent Clerc becomes CEO of Maersk | [15] |
 | Mar 8, 2024 | Bernstein calls the integrator strategy flawed | [7] |
 | May 20, 2025 | CFO Patrick Jany describes the three-phase digital transformation | [4] |
 | 2025 | East-West network launched; more than 90% on-time arrivals | [1] |
@@ -328,6 +336,9 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 
 **[12]** A.P. Moller – Maersk. *Maersk delivered volume growth across all businesses in Q1.* Press release, May 7, 2026. https://www.maersk.com/news/articles/2026/05/07/maersk-delivered-volume-growth-across-all-businesses-in-q1. Accessed December 13, 2026 (captured with Perplexity; seven passages checked against the live page). File: `sources/financial/maersk-q1-2026-results-release-2026-05-07.md`.
 *Description:* Q1 2026 results; first mention of the Middle East conflict, guidance maintained, 8-vessel order, terminal investments in Brazil, Vietnam, Mexico, Saudi Arabia and Germany, World Gateway II. Company source. Its segment comparisons contain internal inconsistencies (see 3f).
+
+**[15]** A.P. Moller – Maersk. *Vincent Clerc* (Executive Leadership Team profile). Undated web page. https://www.maersk.com/about/executive-leadership-team/vincent-clerc. Accessed December 14, 2026. File: `sources/other/maersk-clerc-leadership-profile-accessed-2026-12-14.md`.
+*Description:* Maersk's official profile of its CEO: with the company since 1998, CEO since January 2023, Chief Commercial Officer 2015–2019, and CEO of Ocean & Logistics 2019–2022 leading the transformation to become the integrator of container logistics. Company source. Further biographical details (nationality, education) appear only in search snippets of a linked PDF and are not used.
 
 ### Paraphrase-only sources (notes held; may not be quoted)
 

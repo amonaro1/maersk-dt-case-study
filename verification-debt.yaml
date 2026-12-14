@@ -6,7 +6,7 @@
 # a source or correction before publication.
 #
 # Statuses: unverified | verified | removed | flagged
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 items:
   - id: VD-001
     claim: "Maersk's transformation strategy began in 2016 under CEO Søren Skou (shipping/energy conglomerate to global logistics group)"
@@ -18,7 +18,8 @@ items:
     claim: "Vincent Clerc became CEO in January 2023"
     document: "Main Case (The Integrator Bet); Additional Sources (Exhibit 9)"
     source_needed: "Maersk announcement or annual report; currently a search-result snippet only"
-    status: unverified
+    status: verified
+    resolution: "Confirmed by Maersk's executive profile page [15], captured 2026-12-14"
     date_added: "2026-12-13"
   - id: VD-003
     claim: "Bernstein said Maersk was below L&S targets of 10% organic growth and 6% EBIT margin"

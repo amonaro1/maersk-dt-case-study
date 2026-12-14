@@ -15,19 +15,19 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 **Phase**: First drafts complete — ready for independent verification
 
 **Documents** (required by the assignment, in writing order):
-- [x] Additional Sources — first draft (~4,300 words; range 3,000–5,000)
-- [x] Main Case — first draft (~2,190 words; range 1,500–3,000)
+- [x] Additional Sources — second draft (~4,360 words; range 3,000–5,000)
+- [x] Main Case — second draft (~2,180 words; range 1,500–3,000)
 - [x] Technical Supplement — first draft (~1,030 words; range 500–1,500)
 - Teaching Note — optional; not in required list
 
 ## Source Quality
 
-**Source Registry**: 14 sources (T1: 4 | T2: 4 | T3: 6) — registered 2026-12-13
+**Source Registry**: 15 sources (T1: 5 | T2: 4 | T3: 6) — registered 2026-12-13
 **Last Assessment**: None (next step: assess-sources)
 
 ## Verification Debt
 
-**Open Items**: 7
+**Open Items**: 6 (VD-002 resolved)
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made

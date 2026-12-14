@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 4 | Full-text source in `sources/` folder |
+| T1 — Primary | 5 | Full-text source in `sources/` folder |
 | T2 — Partial | 4 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 6 | Cited but not in repo; unverified |
-| **Total** | **14** | |
+| **Total** | **15** | |
 
 > **Read before using any source (2026-12-13):**
 > - The T1 files are Maersk press releases. Three were captured in the built-in browser and **copied into the files by Claude**; the Q1 release (#12) was captured by Perplexity. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
@@ -60,6 +60,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|----------|--------------|------------|-------------|
 | 8 | Maersk Q4 2025 earnings call (results for FY2025) | T3 | 2026-02-05 | Vincent Clerc (CEO), Patrick Jany (CFO), analysts | COMPANY (call); transcript publisher third-party | — not held. Maersk's investor site posts a webcast but no transcript was found; third-party transcripts exist (e.g., roic.ai, GuruFocus, MarketScreener), likely paywalled and possibly machine-transcribed | Verbatim source for Clerc's admission that L&S fell short of its 6% EBIT target (reported by Loadstar, #6). Needed for any direct quote |
 | 9 | Maersk Q3 2026 earnings call | T3 | 2026-11-05 | Vincent Clerc (CEO), CFO, analysts | COMPANY (call); transcript publisher third-party | — not held | Most recent Clerc statements on strategy, capital allocation, and 2027 outlook |
+| 15 | Maersk executive profile: "Vincent Clerc" | T1 | undated (accessed 2026-12-14) | Corporate web page — VERBATIM (Claude-copied capture) | COMPANY | `other/maersk-clerc-leadership-profile-accessed-2026-12-14.md` | With Maersk since 1998; CEO from January 2023; CEO Ocean & Logistics 2019–2022 leading the transformation to become "the integrator of container logistics"; Chief Commercial Officer 2015–2019; leadership roles in the USA and Denmark |
 
 ---
 
