@@ -74,4 +74,48 @@ This is the first session; the repository had just been created from the starter
 
 ### Closing summary
 
+*(Written at the start of Session 2, December 14, 2026, because Session 1 ended without a closing entry.)*
+
+**Completed:** connected the GitHub repo; configured the case (Maersk, Vincent Clerc, ITEC-617 Fall 2026, 150-minute session, assignment word ranges, three required documents); gathered and registered 14 sources (4 verbatim Maersk releases, 4 paraphrased third-party notes, 6 still to obtain); drafted all three documents within the assignment's ranges (Additional Sources ~4,300 words, Main Case ~2,190, Technical Supplement ~1,030); ran a draft quote and figure check; logged 7 verification-debt items. Everything is pushed to GitHub.
+
+**Not done / carried over:**
+- I have not yet reviewed any of the drafts.
+- The case framing (deploying the 2026 windfall) was chosen by Claude; `case-config.yaml` still describes a "2026 shipping downturn."
+- Verification so far was done by the same session that wrote the drafts, so it counts only as a draft check.
+- Q4 2025 earnings-call transcript and Annual Report 2025 not yet obtained.
+
+**Next:** review the Main Case, settle the framing, obtain the transcript, and run an independent verification pass.
+
+---
+
+## Session 2 — Monday, December 14, 2026, 9:38 AM ET
+
+### Where we left off last session
+
+Claude had drafted all three required documents and logged seven unverified claims, but I had not yet reviewed the drafts or confirmed the windfall framing.
+
+### Plan for today
+
+*(Proposed by Claude from last session's next steps; to be confirmed.)*
+- Review the Main Case draft and confirm or change the framing; update the topic in `case-config.yaml` to match.
+- Obtain the Q4 2025 earnings-call transcript and the Annual Report 2025, to clear verification-debt items VD-001, VD-002 and VD-007.
+- Run an independent verification pass on the three documents (a fresh session, not the one that wrote them).
+- Revise the drafts based on my review and the verification findings.
+
+### Actions taken
+
+| Time (ET) | Action | Key prompt | Result |
+|-----------|--------|------------|--------|
+| 9:38 AM | Started Session 2 and this entry | Standard session-start logging prompt | Claude checked GitHub for overnight changes (none), added the missing Session 1 closing summary, and opened this entry. |
+
+### Where AI output was helpful
+
+*(To be filled in as we work.)*
+
+### Corrections and verification notes
+
+*(To be filled in as we work.)*
+
+### Closing summary
+
 *(To be added at the end of the session.)*
