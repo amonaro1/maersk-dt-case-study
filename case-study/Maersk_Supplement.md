@@ -10,7 +10,7 @@
 
 Container lines run large fixed networks: ships, containers, port calls and schedules that cost roughly the same whether a vessel sails full or half-empty.† Revenue depends on two variables, volume and freight rate. Because costs are largely fixed in the short run, small changes in the rate produce large changes in profit.
 
-Maersk's own sensitivity tables make the point (Exhibit 3c of the Additional Sources). In February 2026, a $100 change in the average freight rate per forty-foot container (FFE) was expected to move full-year EBIT by $1.3 billion, while a change of 100,000 FFE in volume would move it by only $0.01 billion [1]. Rates, not volumes, drive the results.
+Maersk's own sensitivity tables make the point (Additional Sources, Section 3c). In February 2026, a $100 change in the average freight rate per forty-foot container (FFE) was expected to move full-year EBIT by $1.3 billion, while a change of 100,000 FFE in volume would move it by only $0.01 billion [1]. Rates, not volumes, drive the results.
 
 Rates are set by the balance of ship capacity and cargo demand. Two forces dominated 2025–2026:
 

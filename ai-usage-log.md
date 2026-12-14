@@ -107,14 +107,19 @@ Claude had drafted all three required documents and logged seven unverified clai
 | Time (ET) | Action | Key prompt | Result |
 |-----------|--------|------------|--------|
 | 9:38 AM | Started Session 2 and this entry | Standard session-start logging prompt | Claude checked GitHub for overnight changes (none), added the missing Session 1 closing summary, and opened this entry. |
+| 9:41 AM | Redrafted the Additional Sources document to the assignment's required contents | "Draft, in this order — 12. Additional Sources (3,000–5,000 words). Include: a bibliography with URLs, dates and descriptions; quotes grouped by theme, with who said them; a table of data points with their sources; a timeline of key events" | Claude restructured the document into five sections: themes summary; quotations grouped into seven themes (strategy, volatility, L&S, investment, cost/organisation, network/customers, technology/AI), each with speaker, role, date and source; 64 numbered data points (D1–D64) with sources; a 20-event timeline; and a bibliography of 12 sources with URL, date, access date and a description of each. ~4,160 words (range 3,000–5,000). |
+| 9:55 AM | Checked the redraft | — | Script found 23 block quotations, all 23 matching the Maersk release files word for word, each with a speaker line; a deliberately altered control quote was correctly not matched. The 3 unmatched quoted items were labels and an article title, not quotations. Updated one cross-reference in the Technical Supplement that pointed to the old exhibit numbering. Author and verifier were the same session. |
 
 ### Where AI output was helpful
 
-*(To be filled in as we work.)*
+- Reorganised the evidence file to the assignment's four required elements in about 15 minutes, while keeping every source traceable to its file in `sources/`.
+- Built a numbered data table (D1–D64) that the Main Case and Supplement figures can be checked against.
 
 ### Corrections and verification notes
 
-*(To be filled in as we work.)*
+- **Quotes by theme vs. who said them:** only Maersk's own press releases are held verbatim, so every quotation comes from Clerc's prepared CEO statements or company text. Views of the CFO, Bernstein, The Loadstar and Logistics Viewpoints appear as labelled paraphrases, not quotations. The quote section therefore shows almost entirely the company's voice; obtaining the earnings-call transcripts would add Clerc's unscripted words.
+- **Bibliography gaps:** the Lloyd's List article's date and URL were not recorded; investor-site links for the annual report and Q4 2025 call point to the investor home page because exact file URLs were not captured.
+- **Clerc's quotes are prepared statements:** the document now says so explicitly, so readers do not mistake them for interview answers.
 
 ### Closing summary
 
