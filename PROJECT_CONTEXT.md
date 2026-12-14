@@ -22,8 +22,8 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: Not yet populated (run `/add-sources`)
-**Last Assessment**: None
+**Source Registry**: 14 sources (T1: 3 | T2: 4 | T3: 7) — registered 2026-12-13
+**Last Assessment**: None (next step: assess-sources)
 
 ## Verification Debt
 
@@ -39,10 +39,11 @@ See `verification-debt.yaml` for details.
 
 ## Open Questions
 
-- Source materials needed
+- Topic wording assumes a "2026 shipping downturn", but 2026 turned into a strong year (EBIT guidance raised to $8.0–8.5bn by Nov). Author to decide whether to reframe.
+- T3 sources to obtain: Annual Report 2025, Q3 2026 interim report, Q4 2025 and Q3 2026 earnings-call transcripts
 
 ## Next Steps
 
-1. Add source materials to `sources/` folder
-2. Run `/add-sources` to register them
+1. Decide on topic framing given 2026's reversal
+2. Obtain priority T3 sources (annual report, call transcripts)
 3. Run `/assess-sources` to evaluate readiness

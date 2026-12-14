@@ -36,10 +36,15 @@ This is the first session; the repository had just been created from the starter
 | 9:18 PM | Set session length and document lengths | "2 1/2 hours"; "Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000." | 150-minute session. Claude set targets at range midpoints (2,250 / 1,000 / 4,000) and kept the ranges in the config. |
 | 9:19 PM | Wrote setup files | — | Claude wrote `case-config.yaml` and `PROJECT_CONTEXT.md`, and dated `verification-debt.yaml`. Pushed to GitHub. |
 | 9:20 PM | Checked the required-documents setting | "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only." | Claude re-read the pushed file and confirmed the list already had exactly those three documents; no change was needed. |
+| 9:21 PM | Started source gathering | "Start gathering those sources" | Claude ran web searches (Maersk 2026 results, Clerc interviews, Maersk AI/digital, earnings-call transcripts, integrator-strategy critics), then captured pages in the built-in browser on my computer, because the cloud workspace's shell is blocked from investor.maersk.com. |
+| 9:25–9:45 PM | Saved and registered 7 source files; listed 7 more as needed | — | 3 Maersk results press releases saved as verbatim text (T1); 4 third-party articles saved as paraphrased notes only (T2); 7 sources identified but not yet obtained (T3). `sources/Source_Registry.md` filled in with tier, independence and processing status for all 14. |
+| 9:46 PM | Checked the saved files | — | Script confirmed all 14 registry rows are numbered uniquely, tier counts match (3/4/7), and every registered file exists with a provenance header. Claude then checked 13 passages from two of the T1 releases against the live maersk.com pages: all 13 matched exactly, and a deliberately altered control sentence was correctly reported as not found. The Q2 2026 release was not checked this way. |
 
 ### Where AI output was helpful
 
 - Quickly located the right repository among four by its push timestamp, and summarized a large kit (README, AGENTS.md, quickstarts) into the deliverables and next step.
+- Found the most recent results (Q3 2026, released Nov 5, 2026) rather than stopping at the February outlook, which changed the picture of the case (see corrections below).
+- Found both sides of the strategy debate: a named critic (Bernstein, via The Loadstar) and an independent favourable view (Logistics Viewpoints), plus a CFO interview on the digital transformation itself (Deloitte).
 - Grounded the topic in current facts (a search of Maersk's February 2026 results) rather than proposing it from memory, which surfaced the downturn-versus-transformation tension the case can be built on.
 
 ### Corrections and verification notes
@@ -49,7 +54,14 @@ This is the first session; the repository had just been created from the starter
 - **Corrected AI default:** Claude recommended the kit's default lengths (2,500 / 1,500 / 2,000 words). I overrode them with the assignment's ranges; note that the kit's default Additional Sources target (2,000) was below the assignment's 3,000-word minimum.
 - **Ambiguous answer caught:** I answered "yes" to an either/or semester question; Claude asked again instead of guessing (Fall 2026).
 - **Stale template file:** `PROJECT_CONTEXT.md` described the template's own development; setup overwrote it with this case's details.
-- **Facts used for the topic are not yet sources:** the Feb 2026 figures above came from web search results (Maersk press release, Maritime Executive, Lloyd's List). They are not yet saved in `sources/` and must be added and registered before being used in any document.
+- **AI error caught — wrong guidance figure:** when proposing the topic, Claude told me Maersk's 2026 outlook ranged from a $1.5bn EBIT loss to a $1.5bn profit, citing The Maritime Executive. Maersk's own 5 Feb 2026 release gives underlying EBIT guidance of −$1.5bn to **+$1.0bn**. The secondary source was wrong (or misread) and Claude repeated it without checking the primary. Corrected in the registry (source #14 carries a warning).
+- **Topic premise overtaken by events:** the topic wording I accepted says "through a 2026 shipping downturn." The sources show the downturn forecast in February did not happen: after Strait of Hormuz disruption and port congestion, Maersk raised 2026 EBIT guidance three times, to $8.0–8.5bn by November. The topic needs revisiting before writing; not changed yet, pending my decision.
+- **Typo in a company source:** Maersk's Q2 and Q3 2026 releases list the original May EBIT guidance as "1.5-1.0" (minus sign missing). Recorded in capture notes; the Feb release shows −1.5 to 1.0.
+- **Conflicting figure between sources:** The Loadstar gives Q4 2024 Ocean profit as ~$1.4bn; Maersk's release says EBIT was USD 1.6bn in Q4 2024. Unresolved; flagged in the notes file.
+- **Unverified snippet kept separate:** Bernstein's 10% growth / 6% margin target figures came from a search snippet; the article itself is paywalled. Marked as unverified in the notes.
+- **Decision on third-party text:** Claude saved only paraphrased notes for news and consultancy articles (no verbatim text) because the repository will be made public at submission. Consequence: nothing from those four sources can be quoted until I save the full articles myself.
+- **Capture method limitation:** the browser text was copied into the T1 files by Claude rather than downloaded directly, so the files are a transcription. Spot-checks above matched, but quoted passages should still be checked against the URLs.
+- **Facts used for the topic, now sourced:** the Feb 2026 figures first came from search results. Maersk's 5 Feb 2026 release is now saved and registered (source #1), which is how the guidance error above was caught. The Lloyd's List and Maritime Executive items remain unread (T3).
 
 ### Closing summary
 

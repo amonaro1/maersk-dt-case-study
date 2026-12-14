@@ -12,10 +12,15 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 0 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **0** | |
+| T1 — Primary | 3 | Full-text source in `sources/` folder |
+| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
+| T3 — Referenced | 7 | Cited but not in repo; unverified |
+| **Total** | **14** | |
+
+> **Read before using any source (2026-12-13):**
+> - The three T1 files are Maersk press releases captured from maersk.com in the built-in browser and **copied into the files by Claude**. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
+> - The four T2 files are **paraphrased notes**, not article text. Nothing in them may be quoted. Third-party articles were deliberately not copied in full because this repository will be made public at submission. To quote one, save it yourself (browser Print → Save as PDF into the same subfolder) and it can be re-registered as T1.
+> - T3 items are sources identified as needed but not yet obtained.
 
 ### Tier Definitions
 
@@ -53,6 +58,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| 8 | Maersk Q4 2025 earnings call (results for FY2025) | T3 | 2026-02-05 | Vincent Clerc (CEO), Patrick Jany (CFO), analysts | COMPANY (call); transcript publisher third-party | — not held. Maersk's investor site posts a webcast but no transcript was found; third-party transcripts exist (e.g., roic.ai, GuruFocus, MarketScreener), likely paywalled and possibly machine-transcribed | Verbatim source for Clerc's admission that L&S fell short of its 6% EBIT target (reported by Loadstar, #6). Needed for any direct quote |
+| 9 | Maersk Q3 2026 earnings call | T3 | 2026-11-05 | Vincent Clerc (CEO), CFO, analysts | COMPANY (call); transcript publisher third-party | — not held | Most recent Clerc statements on strategy, capital allocation, and 2027 outlook |
 
 ---
 
@@ -60,6 +67,12 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
+| 1 | Maersk press release: "Maersk delivered a strong 2025 with progress across the business" | T1 | 2026-02-05 | Results press release — VERBATIM (Claude-copied capture) | COMPANY — Maersk's own release | `financial/maersk-fy2025-results-release-2026-02-05.md` | FY2025 revenue $54.0bn, EBITDA $9.5bn, EBIT $3.5bn; Q4 Ocean EBIT −$153m; L&S "not yet at full potential"; ~1,000 of ~6,000 corporate roles cut ($180m); L&S regrouped into Landside/Forwarding/Solutions; 2026 guidance EBIT −1.5 to 1.0bn; Clerc statement |
+| 2 | Maersk press release: "Maersk delivers strong Q2 and raises full year guidance" | T1 | 2026-08-13 | Results press release — VERBATIM (Claude-copied capture) | COMPANY — Maersk's own release | `financial/maersk-q2-2026-results-release-2026-08-13.md` | Q2 revenue $15.8bn (+20%), EBIT $1.6bn; Strait of Hormuz disruption; Q1 Ocean EBIT −$192m; L&S margin 5.1%; Suape ($350m) and Lien Chieu (>$1.7bn) investments; Clerc: "new era of heightened volatility", must keep investing in infrastructure and scale |
+| 3 | Maersk press release: "Maersk converts market opportunities into significantly higher earnings and raises full-year guidance" | T1 | 2026-11-05 | Results press release — VERBATIM (Claude-copied capture) | COMPANY — Maersk's own release | `financial/maersk-q3-2026-results-release-2026-11-05.md` | Q3 revenue $18.1bn (+27%), EBIT $3.3bn; 2026 EBIT guidance raised to $8.0–8.5bn; full guidance trail Feb→Nov; L&S revenue +13%, margin 5.8%; 26 dual-fuel vessels ordered; Clerc cites AI-infrastructure cargo demand |
+| 10 | Maersk Annual Report 2025 (PDF) | T3 | 2026-02-05 | Annual report | COMPANY | — not held. investor.maersk.com (shell access to that host is blocked in this workspace; download it in your browser and drop it into `financial/`) | Strategy, business model, segment targets, technology/digital disclosures, risk management |
+| 11 | Maersk Interim Report Q3 2026 (PDF) | T3 | 2026-11-05 | Interim report | COMPANY | — not held; same route as #10 | Segment detail behind #3, L&S subsegment figures |
+| 12 | Maersk press release, Q1 2026 results | T3 | 2026-05-07 | Results press release | COMPANY | — not captured yet (URL found: maersk.com/news/articles/2026/05/07/maersk-delivered-volume-growth-across-all-businesses-in-q1) | Q1 figures; first reaction to Middle East disruption |
 
 ---
 
@@ -67,6 +80,10 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
+| 6 | "Maersk overhauls logistics and forwarding after profit slump" — notes in `news/loadstar-maersk-overhauls-logistics-notes-2026-02-05.md` | T2 | 2026-02-05 | The Loadstar | Gavin van Marle | INDEPENDENT — trade-press staff reporter | Reporter's judgment that the "integrator of logistics" concept has given way to a more pragmatic approach; reports Clerc acknowledging L&S fell short of 6% EBIT target. Paraphrased notes only |
+| 7 | "Commercial risk to Maersk from its integrator strategy is 'too high'" — notes in `news/loadstar-bernstein-integrator-risk-notes-2024-03-08.md` | T2 | 2024-03-08 | The Loadstar | Alexander Whiteman | INDEPENDENT reporter relaying INTERESTED sell-side analyst (Bernstein) | Bernstein: strategy "looks flawed"; $8bn+ of M&A since 2020; targets of 10% organic growth / 6% EBIT margin missed. Paywalled — only opening seen; target figures from search snippet only |
+| 13 | "Maersk faces 'crunch year' for integrator strategy" | T3 | unknown (2024–2025) | Lloyd's List | unknown | INDEPENDENT — trade press | Frames the downturn and 2M exit as a stress test of the 2016 strategy. Paywalled; not read |
+| 14 | "Maersk Predicts Difficult Times for Industry After a Strong Performance" | T3 | 2026-02-05 | The Maritime Executive | staff | INDEPENDENT | Feb 2026 outlook coverage. **Warning:** its search snippet gives the 2026 worst/best-case as a $1.5bn loss to $1.5bn profit, but Maersk's own release (#1) gives EBIT guidance of −1.5 to +1.0bn. Do not use its figures without checking |
 
 ---
 
@@ -74,6 +91,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
+| 4 | "Digital transformation reshapes Maersk from shipping giant to global logistics integrator" (interview with CFO Patrick Jany) | T2 | 2025-05-20 | Deloitte Denmark | INTERESTED — consultancy thought-leadership content built around a Maersk executive; Deloitte promotes its CFO programme alongside | `reports/deloitte-jany-digital-transformation-notes-2025-05-20.md` (paraphrased notes) | Three-phase digital transformation (platform rebuild done; deployment ongoing; scaling integrated experiences begun); "happy flow" process lesson; GenAI customer-service tool; AI cash forecasting; 13 logistics offerings; many small AI wins over one big bet |
+| 5 | "Maersk's Integrated Logistics Strategy Is Gaining Traction" | T2 | 2026-04-29 | Logistics Viewpoints (ARC Advisory Group) | INDEPENDENT of Maersk; ARC sells supply-chain technology research, which may colour the coordination-technology framing | `reports/logistics-viewpoints-integrated-strategy-notes-2026-04-29.md` (paraphrased notes) | Structure now credible; hard part is making ocean, terminals, inland, warehousing, air, customs act as one system; disruption is the real test; goal is revenue quality and switching costs |
 
 ---
 
@@ -102,4 +121,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-*Updated by `/add-sources`. Last updated: not yet.*
+*Updated by `/add-sources`. Last updated: 2026-12-13 (Session 1 — initial source gathering by Claude).*
