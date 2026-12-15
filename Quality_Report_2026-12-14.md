@@ -124,3 +124,15 @@ Not highlighted: "34 dual-fuel vessels" (8 + 26) is likewise an unlabelled calcu
 - Verification debt: VD-001, VD-004 and VD-005 removed with their claims; VD-002 verified; VD-003, VD-006 and VD-007 remain (all labelled in the text).
 
 **Still not done:** independent re-verification; earnings-call transcript for VD-007.
+
+## Addendum 2 — author's alignment review, December 15, 2026
+
+Five issues raised by the author and fixed (same session; re-checked by script, not independently):
+
+1. **SCFI and three other glossary entries** carried both a citation and the † general-knowledge mark → citations removed; the definitions are marked † only.
+2. **Fleet-cap mismatch** parenthetical moved out of the Supplement's competitive analysis into a footnote; the conflict remains recorded in Additional Sources 3f.
+3. **Discussion Question 1** relied on Q3 segment EBIT that Maersk did not state → Exhibit 2 now shows an estimated Q3 L&S EBIT of ≈$260m with the method ($218m ÷ 5.5% × 1.13 × 5.8%, from [1] and [3]); Terminals is left as not stated, and the question acknowledges both. Added as D31a in the Additional Sources.
+4. **Bernstein "commercial risk too high"** in the Main Case option table and the Supplement softened to the verified point (Bernstein called the strategy flawed in 2024 [7]).
+5. **Q1 Ocean source note** corrected: Maersk's page labels $743m as "the previous quarter," but the previous quarter (Q4 2025) was –$153m, so $743m is probably Q1 2025 (unconfirmed; not used). Updated in Additional Sources 3f and the Source Registry.
+
+Re-check: 38 quotations still trace word for word; no glossary row carries both † and a citation; "commercial risk" no longer appears outside article titles; word counts Main Case ~2,370, Supplement ~1,190, Additional Sources 4,915 raw / ~4,070 words, all within range.

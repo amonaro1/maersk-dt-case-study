@@ -190,6 +190,7 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 | D29 | Ocean EBIT | $2.6bn (Q3 2025: $567m) | Q3 2026 | [3] |
 | D30 | Ocean share of group EBIT | ~79% *(calculated)* | Q3 2026 | [3] |
 | D31 | L&S revenue growth / margin | +13% / 5.8% (Q3 2025: 5.5%) | Q3 2026 | [3] |
+| D31a | L&S EBIT (estimated) | ≈$260m *(calculated: $218m ÷ 5.5% × 1.13 × 5.8%)* | Q3 2026 | [1], [3] |
 | D32 | Terminals volume growth / utilisation | +2.6% / 85% (Q3 2025: 90%) | Q3 2026 | [3] |
 | D33 | Terminals adjusted EBIT margin | 32.5% (32.0%) | Q3 2026 | [3] |
 | D34 | Ocean vessel utilisation | 96% | Q1, Q2, Q3 2026 | [12], [2], [3] |
@@ -261,7 +262,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | Issue | Handling |
 |---|---|
 | Maersk's Q2 and Q3 releases print the May EBIT guidance as "1.5-1.0"; the February and May releases show –1.5 to 1.0 | –1.5 to 1.0 used |
-| Maersk's Q1 page compares segment EBIT inconsistently (Ocean "down from USD 743m in the previous quarter. Was USD -153 in Q4 2025"); confirmed on the live page December 13, 2026 | Only the Q1 values used [12], cross-checked with [2] |
+| Maersk's Q1 page labels its comparisons inconsistently: Ocean EBIT is "down from USD 743m in the previous quarter. Was USD -153 in Q4 2025" (wording confirmed on the live page December 13, 2026). The previous quarter was Q4 2025 (–$153m [1]), so the $743m is probably Q1 2025, a year-on-year comparison; no registered source confirms Q1 2025 Ocean EBIT | Only the Q1 2026 values used [12], cross-checked with [2]; $743m not used |
 | The Loadstar gives Q4 2024 Ocean profit as about $1.4bn; Maersk gives $1.6bn | Maersk's figure used |
 | Clerc's join year and CCO dates: biography PDF [20] says 1997 and 2015–2017; web profile [15] says 1998 and 2015–2019 | Author chose [20] |
 | The Maritime Executive's search snippet gives February's range as a $1.5bn loss to $1.5bn profit; Maersk says –$1.5bn to +$1.0bn | Maersk's figure used; [14] not used |

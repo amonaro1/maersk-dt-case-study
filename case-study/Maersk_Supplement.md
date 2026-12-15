@@ -33,13 +33,13 @@ The two forces can reverse together. A return to Red Sea routings would raise ef
 
 Source: Alphaliner data as of November 10, 2026, via trans.info [16]. Shares measure operated fleet capacity, not cargo carried or revenue.
 
-**Two strategies.** MSC has chosen scale in ships: its fleet is about 2.77 million TEU larger than Maersk's, and its orderbook equals 45% of its current fleet [16]. Maersk chose a different path. In June 2026, The Loadstar reported Alphaliner's view that Maersk had deliberately capped its fleet from early 2024 and that its share had fallen to about 13.7%, its lowest in some 20 years [19]. (Only the article's opening could be read, and the reported cap of 4.1–4.3 million TEU does not match the 4.71 million TEU in the November ranking; the difference is unreconciled.) Maersk is still adding ships, with about 1.80 million TEU on order against MSC's 3.38 million [16], including 34 vessels ordered in 2026 [12, 3]. But it has grown its fleet more slowly than MSC while also investing in logistics and terminals [12, 2, 3]: that combination is the integrator bet.
+**Two strategies.** MSC has chosen scale in ships: its fleet is about 2.77 million TEU larger than Maersk's, and its orderbook equals 45% of its current fleet [16]. Maersk chose a different path. In June 2026, The Loadstar reported Alphaliner's view that Maersk had deliberately capped its fleet from early 2024 and that its share had fallen to about 13.7%, its lowest in some 20 years [19].[^1] Maersk is still adding ships, with about 1.80 million TEU on order against MSC's 3.38 million [16], including 34 vessels ordered in 2026 [12, 3]. But it has grown its fleet more slowly than MSC while also investing in logistics and terminals [12, 2, 3]: that combination is the integrator bet.
 
 ### Logistics and freight forwarding
 
 Maersk's L&S business competes with large freight forwarders that do not own ships. In Armstrong & Associates' 2026 ranking, Kuehne+Nagel and DSV tied for first, followed by DHL, Sinotrans and Nippon Express [18]. Their 2025 revenue ran from $33.8 billion (Kuehne+Nagel) to $37.4 billion (DSV) [18]. DSV rose from 10th place in 2010 through acquisitions, most recently DB Schenker [18]. These figures were confirmed against the published ranking article on December 14, 2026.
 
-**Why it matters.** Forwarders are also major buyers of ocean freight, so a carrier that competes with them in logistics risks selling ship space to its own rivals.† Bernstein judged the commercial risk of Maersk's strategy too high [7].
+**Why it matters.** Forwarders are also major buyers of ocean freight, so a carrier that competes with them in logistics risks selling ship space to its own rivals.† In 2024, investment bank Bernstein called Maersk's integrator strategy flawed [7].
 
 ## 3. The Integrator Business Model
 
@@ -69,13 +69,15 @@ The promise is one provider, one data view and fewer hand-offs for the customer,
 |---|---|
 | **TEU / FFE** | Twenty-foot / forty-foot equivalent unit, standard measures of container capacity; one FFE equals two TEU.† |
 | **Spot vs. contract rate** | Price for an immediate shipment vs. a rate agreed for a period, often a year.† |
-| **SCFI** | Shanghai Containerised Freight Index, a benchmark for spot rates out of Shanghai [3].† |
+| **SCFI** | Shanghai Containerised Freight Index, a benchmark for spot rates out of Shanghai.† |
 | **Utilisation** | Share of vessel or terminal capacity in use; Maersk's Ocean utilisation was 96% in Q1–Q3 2026 [12, 2, 3]. |
 | **Orderbook** | Ships ordered but not yet delivered [16]. |
-| **Bunker / BAF** | Ship fuel / bunker adjustment factor, a surcharge passing fuel-cost changes to customers [1].† |
+| **Bunker / BAF** | Ship fuel / bunker adjustment factor, a surcharge passing fuel-cost changes to customers.† |
 | **Ton-miles** | Cargo weight multiplied by distance; rises when ships take longer routes [17]. |
 | **Freight forwarder** | Firm that arranges transport across carriers for shippers without operating the main vessels.† |
-| **LCL** | Less-than-container load: shipments that share a container [1, 6].† |
+| **LCL** | Less-than-container load: shipments that share a container.† |
 | **Drayage** | Short-distance trucking of containers to and from ports.† |
-| **Underlying EBIT** | EBIT adjusted for items management treats as non-recurring; the basis of Maersk's guidance [1].† |
+| **Underlying EBIT** | EBIT adjusted for items management treats as non-recurring.† |
 | **Free cash flow** | Operating cash flow after capital expenditure.† |
+
+[^1]: Only the opening of The Loadstar's article could be read. The fleet cap it reports (4.1–4.3 million TEU) does not match the 4.71 million TEU in the November 2026 ranking [16]; the difference is unreconciled (see Additional Sources, Section 3f).

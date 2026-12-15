@@ -88,7 +88,7 @@ Clerc's options were not mutually exclusive, but each carried a cost.
 
 | Option | Case for | Case against |
 |---|---|---|
-| **Accelerate the integrator**: invest in L&S and complete the digital platform's third phase | Use a strong year to build a steadier business before the next downturn; L&S margins were rising | L&S still below its own target; some 2026 growth depended on the crisis; critics see the commercial risk as too high [7] |
+| **Accelerate the integrator**: invest in L&S and complete the digital platform's third phase | Use a strong year to build a steadier business before the next downturn; L&S margins were rising | L&S still below its own target; some 2026 growth depended on the crisis; Bernstein called the strategy flawed in 2024 [7] |
 | **Double down on assets**: more ships, terminals and capacity | Congestion showed infrastructure was scarce; Terminals delivered record results in 2025 and steady quarterly EBIT in 2026 [1, 12, 2]; Clerc had argued for "critical trade infrastructure and scale" [2] | Vessels ordered in 2026 arrive in 2029–2030; Maersk itself warned of overcapacity in early 2026 [1, 12] |
 | **Return more capital**: larger buy-backs or dividends | If the windfall is cyclical, shareholders may value cash over new commitments | Could starve the capabilities the strategy depends on |
 | **Hold a buffer**: keep cash in reserve | The swing from February to November showed how fast conditions change | Idle capital earns little |
@@ -101,7 +101,7 @@ Before he could decide how to allocate the windfall, Clerc had to decide what st
 
 ## Discussion Questions
 
-1. Did 2026 vindicate Maersk's integrator strategy or expose it? Use the segment results in Exhibits 2 and 3 to support your answer.
+1. Did 2026 vindicate Maersk's integrator strategy or expose it? Use the segment results in Exhibits 2 and 3 to support your answer. Note that Maersk's Q3 release does not state Terminals EBIT, and Logistics & Services EBIT for Q3 is an estimate.
 2. Rank the four options in "The Choices." Which would you recommend to Clerc, and what would you need to believe about freight rates in 2027–2029 for your choice to be right?
 3. What message would each option send to employees, customers and investors about the strategy Clerc has led since 2019? Does that signal matter as much as the financial return?
 4. In 2025, CFO Patrick Jany described a three-phase digital transformation [4]. What evidence would show that Maersk's services now operate as a single coordinated system under disruption, and what data would you ask management for?
@@ -129,9 +129,9 @@ Sources: [1], [12], [2], [3]. By comparison, a change of 100,000 FFE in volume w
 | Q4 2025 | –153 | 194 | 321 | not stated |
 | Q1 2026 | –192 | 173 | 436 | 340 |
 | Q2 2026 | 935 | 217 | 458 | 1,600 |
-| Q3 2026 | 2,600 | not stated | not stated | 3,300 |
+| Q3 2026 | 2,600 | ≈260 (estimated) | not stated | 3,300 |
 
-Sources: [1], [12], [2], [3]. Q3 2026 segment EBIT for L&S and Terminals is not stated in the press release.
+Sources: [1], [12], [2], [3]. Q3 2026 segment EBIT for L&S and Terminals is not stated in the press release. The L&S figure is estimated from figures Maersk does state: Q3 2025 L&S EBIT of $218m [1] at a 5.5% margin [3] implies Q3 2025 revenue of about $3.96bn; 13% growth [3] gives about $4.48bn in Q3 2026; at a 5.8% margin [3] that is about $260m (calculated). Terminals EBIT cannot be estimated from the sources held.
 
 ## Exhibit 3: Logistics & Services Indicators
 
