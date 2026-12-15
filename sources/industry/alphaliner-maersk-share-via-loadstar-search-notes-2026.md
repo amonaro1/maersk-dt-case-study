@@ -1,7 +1,7 @@
 ---
 source: "MSC becomes first carrier to break 20% global market share barrier" (reporting Alphaliner)
 publisher: The Loadstar
-date_published: 2026 (exact date not captured)
+date_published: 2026-06-10 (author Gavin van Marle; seen on the page 2026-12-14)
 url: https://theloadstar.com/msc-becomes-first-carrier-to-break-20-global-market-share-barrier/
 accessed: 2026-12-14
 retrieved_by: Claude, web-search result snippet only (page not opened)

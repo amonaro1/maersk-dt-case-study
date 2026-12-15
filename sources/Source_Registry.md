@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 5 | Full-text source in `sources/` folder |
+| T1 — Primary | 6 | Full-text source in `sources/` folder |
 | T2 — Partial | 8 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 6 | Cited but not in repo; unverified |
-| **Total** | **19** | |
+| **Total** | **20** | |
 
 > **Read before using any source (2026-12-13):**
 > - The T1 files are Maersk press releases. Three were captured in the built-in browser and **copied into the files by Claude**; the Q1 release (#12) was captured by Perplexity. Treat them as VERBATIM text but spot-check any passage you quote against the URL.
@@ -61,6 +61,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 8 | Maersk Q4 2025 earnings call (results for FY2025) | T3 | 2026-02-05 | Vincent Clerc (CEO), Patrick Jany (CFO), analysts | COMPANY (call); transcript publisher third-party | — not held. Maersk's investor site posts a webcast but no transcript was found; third-party transcripts exist (e.g., roic.ai, GuruFocus, MarketScreener), likely paywalled and possibly machine-transcribed | Verbatim source for Clerc's admission that L&S fell short of its 6% EBIT target (reported by Loadstar, #6). Needed for any direct quote |
 | 9 | Maersk Q3 2026 earnings call | T3 | 2026-11-05 | Vincent Clerc (CEO), CFO, analysts | COMPANY (call); transcript publisher third-party | — not held | Most recent Clerc statements on strategy, capital allocation, and 2027 outlook |
 | 15 | Maersk executive profile: "Vincent Clerc" | T1 | undated (accessed 2026-12-14) | Corporate web page — VERBATIM (Claude-copied capture) | COMPANY | `other/maersk-clerc-leadership-profile-accessed-2026-12-14.md` | With Maersk since 1998; CEO from January 2023; CEO Ocean & Logistics 2019–2022 leading the transformation to become "the integrator of container logistics"; Chief Commercial Officer 2015–2019; leadership roles in the USA and Denmark |
+| 20 | Maersk CEO biography PDF: "BIO — Vincent Clerc" | T1 | undated (added 2026-12-15) | Company PDF — original PDF plus machine-extracted text | COMPANY — Clerc's first-person bio | `other/maersk-vincent-clerc-bio.pdf`; text in `other/maersk-vincent-clerc-bio-text-2026-12-15.md` | Born 1972; Swiss; joined Maersk 1997; full career summary (Finance Business Partnering 1997–2004; trade roles in New Jersey, Copenhagen, Beijing; Chief Trade and Marketing Officer 2012–15; CCO Maersk Line 2015–17; EVP 2017; CEO Ocean & Logistics 2019; CEO 2023); MBA Columbia/LBS 2009; strategic vision "to become the Global Integrator". Conflicts with #15 on join year and CCO dates — #20 used per author |
 
 ---
 
@@ -83,7 +84,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-------------|--------|--------------|-------------|
 | 6 | "Maersk overhauls logistics and forwarding after profit slump" — notes in `news/loadstar-maersk-overhauls-logistics-notes-2026-02-05.md` | T2 | 2026-02-05 | The Loadstar | Gavin van Marle | INDEPENDENT — trade-press staff reporter | Reporter's judgment that the "integrator of logistics" concept has given way to a more pragmatic approach; reports Clerc acknowledging L&S fell short of 6% EBIT target. Paraphrased notes only |
 | 7 | "Commercial risk to Maersk from its integrator strategy is 'too high'" — notes in `news/loadstar-bernstein-integrator-risk-notes-2024-03-08.md` | T2 | 2024-03-08 | The Loadstar | Alexander Whiteman | INDEPENDENT reporter relaying INTERESTED sell-side analyst (Bernstein) | Bernstein: strategy "looks flawed"; $8bn+ of M&A since 2020; targets of 10% organic growth / 6% EBIT margin missed. Paywalled — only opening seen; target figures from search snippet only |
-| 13 | "Maersk faces 'crunch year' for integrator strategy" | T3 | unknown (2024–2025) | Lloyd's List | unknown | INDEPENDENT — trade press | Frames the downturn and 2M exit as a stress test of the 2016 strategy. Paywalled; not read |
+| 13 | "Maersk faces 'crunch year' for integrator strategy" | T3 | unknown (likely early 2023; URL https://lloydslist.maritimeintelligence.informa.com/LL1143854/Maersk-faces-crunch-year-for-integrator-strategy) | Lloyd's List | unknown | INDEPENDENT — trade press | Frames the downturn and 2M exit as a stress test of the 2016 strategy. Paywalled; not read |
 | 14 | "Maersk Predicts Difficult Times for Industry After a Strong Performance" | T3 | 2026-02-05 | The Maritime Executive | staff | INDEPENDENT | Feb 2026 outlook coverage. **Warning:** its search snippet gives the 2026 worst/best-case as a $1.5bn loss to $1.5bn profit, but Maersk's own release (#1) gives EBIT guidance of −1.5 to +1.0bn. Do not use its figures without checking |
 
 ---
@@ -96,8 +97,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 5 | "Maersk's Integrated Logistics Strategy Is Gaining Traction" | T2 | 2026-04-29 | Logistics Viewpoints (ARC Advisory Group) | INDEPENDENT of Maersk; ARC sells supply-chain technology research, which may colour the coordination-technology framing | `reports/logistics-viewpoints-integrated-strategy-notes-2026-04-29.md` (paraphrased notes) | Structure now credible; hard part is making ocean, terminals, inland, warehousing, air, customs act as one system; disruption is the real test; goal is revenue quality and switching costs |
 | 16 | Alphaliner fleet ranking 10 Nov 2026, via trans.info — notes in `industry/alphaliner-ranking-via-transinfo-notes-2026-11.md` | T2 | 2026-11 | trans.info (Alphaliner data) | staff | INDEPENDENT | Carrier capacity and shares (MSC 21.5%, Maersk 13.5%, CMA CGM 12.9%, COSCO 10.7%, Hapag-Lloyd 6.9%); top-10 85%; orderbook 15.12m TEU (~44% of fleet); Drewry fleet-growth forecasts 2027–29 |
 | 17 | UNCTAD press release on Review of Maritime Transport 2026 — notes in `industry/unctad-rmt-2026-press-release-notes-2026-11-26.md` | T2 | 2026-11-26 | UNCTAD | — | INDEPENDENT — UN body | Seaborne trade 12.3bn tons in 2025 (+1.9%); zero growth 2026; containerized trade +3.3% 2026; Hormuz traffic down ~95% by early March; spot rates more than doubled Jan–Aug 2026 |
-| 18 | Armstrong & Associates Top 25 Freight Forwarders 2026, via SupplyChain247 — notes in `industry/armstrong-forwarder-ranking-search-notes-2026.md` | T2 (search snippets only) | 2026 | SupplyChain247 / Logistics Management | — | INDEPENDENT | K+N and DSV tied first; 2025 revenue DSV $37.4bn, DHL $35.5bn, K+N $33.8bn; DSV's acquisitions (UTi, Panalpina, Agility GIL, DB Schenker). Unverified against full page |
-| 19 | Alphaliner on MSC passing 20% share and Maersk's fleet cap, via The Loadstar — notes in `industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md` | T2 (search snippet only) | 2026 | The Loadstar | — | INDEPENDENT | Maersk share 13.7%, lowest in ~20 years; deliberate fleet cap ~4.1–4.3m TEU from early 2024. Conflicts with #16 fleet size; unverified |
+| 18 | Armstrong & Associates Top 25 Freight Forwarders 2026, via SupplyChain247 — notes in `industry/armstrong-forwarder-ranking-search-notes-2026.md` | T2 (notes; figures confirmed on page 2026-12-14) | 2026 | SupplyChain247 / Logistics Management | — | INDEPENDENT | K+N and DSV tied first; 2025 revenue DSV $37.4bn, DHL $35.5bn, K+N $33.8bn; DSV's acquisitions (UTi, Panalpina, Agility GIL, DB Schenker). Seven figures and claims confirmed on the SupplyChain247 page on 2026-12-14 |
+| 19 | Alphaliner on MSC passing 20% share and Maersk's fleet cap, via The Loadstar — notes in `industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md` | T2 (search snippet only) | 2026-06-10 | The Loadstar | Gavin van Marle | INDEPENDENT | Maersk share 13.7%, lowest in ~20 years; deliberate fleet cap ~4.1–4.3m TEU from early 2024. Conflicts with #16 fleet size; unverified |
 
 ---
 

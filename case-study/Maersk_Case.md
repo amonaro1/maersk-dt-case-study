@@ -10,21 +10,21 @@
 
 On November 5, 2026, A.P. Møller – Mærsk A/S raised its profit forecast for the third time in five months. It now expected 2026 underlying EBIT of $8.0–8.5 billion and free cash flow of more than $3.0 billion [3].
 
-In February, the same company had told investors to prepare for anything from a $1.5 billion loss to a $1.0 billion profit, and free cash flow as low as negative $3.0 billion [1]. <mark>In nine months, the midpoint of its earnings forecast had moved by about $8.5 billion.</mark><sup>F1</sup>
+In February, the same company had told investors to prepare for anything from a $1.5 billion loss to a $1.0 billion profit, and free cash flow as low as negative $3.0 billion [1]. In nine months, the midpoint of its earnings forecast had moved by about $8.5 billion, from –$0.25 billion to $8.25 billion (calculated from the ranges in [1] and [3]).
 
-For Chief Executive Officer Vincent Clerc, the money raised a decision and a harder question behind it. The decision was what to do with several billion dollars Maersk had not expected to have. The harder question was what the year proved about <mark>the strategy he had spent most of the past seven years building</mark><sup>F4</sup>. Maersk's stated purpose was to be "an integrated logistics company connecting and simplifying its customers’ supply chains" [3], <mark>a business that would earn steadier returns than a shipping line</mark><sup>F2</sup>. Yet in the third quarter, Maersk's Ocean shipping business generated $2.6 billion of the group's $3.3 billion EBIT, <mark>roughly 79%</mark><sup>F3</sup> [3].
+For Chief Executive Officer Vincent Clerc, the money raised a decision and a harder question behind it. The decision was what to do with several billion dollars Maersk had not expected to have. The harder question was what the year proved about his strategy. Maersk's stated purpose was to be "an integrated logistics company connecting and simplifying its customers’ supply chains" [3]. Clerc's own published biography put the goal more directly: "At Maersk, our strategic vision is to become the Global Integrator, offering truly integrated logistics solutions that connect, protect, and simplify our customers’ supply chains" [20]. Yet in the third quarter, Maersk's Ocean shipping business generated $2.6 billion of the group's $3.3 billion EBIT, roughly 79% (calculated from [3]).
 
 The windfall had come from freight rates, the cyclical business the strategy was meant to balance. Should Clerc treat it as fuel for the integrator strategy, as a reason to buy more ships and terminals, or as a cyclical gift to return to shareholders before the cycle turned?
 
 ## The Protagonist
 
-Clerc had been with Maersk since 1998 and became CEO in January 2023 [15]. Before that, according to the company, he held leadership roles in the United States and Denmark, served as Chief Commercial Officer from 2015 to 2019, and was CEO of Ocean & Logistics from 2019 to 2022, "leading the enterprise-wide transformation to become the integrator of container logistics" [15].
+Clerc, born in 1972 and of Swiss nationality, joined Maersk in 1997 and became CEO in January 2023 [20]. According to his Maersk biography, he spent most of his career in Maersk Line: in finance roles in Copenhagen and New Jersey; leading trade routes from New Jersey, Copenhagen and Beijing; as Chief Trade and Marketing Officer from 2012 to 2015; and as Chief Commercial Officer from 2015 to 2017. He became Executive Vice President of A.P. Moller – Maersk in 2017 and CEO of Ocean & Logistics in 2019 [20]. Maersk's website describes that last role as "leading the enterprise-wide transformation to become the integrator of container logistics" [15]. He holds an MBA from Columbia Business School and London Business School [20].
 
-<mark>The integrator strategy, in other words, was not something Clerc had inherited and could quietly reshape.</mark><sup>F5</sup> He had run it before he ran the company. <mark>That gave him deep knowledge of its logic, and a personal stake in whether it worked.</mark><sup>F6</sup>
+Clerc had led the integrator transformation since 2019, first as CEO of Ocean & Logistics and then as Group CEO [20, 15]. He had run it before he ran the company.
 
 ## The Bet
 
-The idea behind the strategy was simple to state. <mark>A traditional container line sells port-to-port transport. An integrator sells the whole chain: ocean freight, port handling, trucking, air freight, customs and warehousing. Customers get a simpler, more reliable supply chain; the provider gets deeper relationships and earnings that depend less on the freight-rate cycle.</mark><sup>F7</sup>
+Analyst Jim Frazer of Logistics Viewpoints summarised the logic in April 2026: ocean freight is essential but volatile, so Maersk is trying to manage more of each customer's logistics flow, across terminals, inland transport, warehousing, customs and air, with the commercial aim of better-quality revenue and higher switching costs [5].
 
 By 2026, Maersk operated through three segments [1]:
 
@@ -32,15 +32,15 @@ By 2026, Maersk operated through three segments [1]:
 - **Logistics & Services (L&S)**, covering inland transport, air freight, warehousing, customs and supply-chain management; and
 - **Terminals**, the port operations run by APM Terminals.
 
-Maersk had built L&S largely through acquisitions; <mark>investment bank Bernstein estimated in 2024 that it had spent more than $8 billion on them since 2020 [7]</mark><sup>F8</sup>. It had also rebuilt its technology. In May 2025, then-Chief Financial Officer Patrick Jany described a three-phase digital transformation: replacing legacy and acquired systems with one platform (complete), rolling it out across the business (under way), and scaling integrated customer experiences (begun). Without the right technology, he argued, Maersk would end up offering the same siloed logistics as its competitors [4].
+Maersk had expanded L&S through acquisitions; The Loadstar reported in 2024 that it had spent more than $8 billion on them since 2020 [7]. It had also rebuilt its technology. In May 2025, Patrick Jany, Maersk's Chief Financial Officer at the time, described a three-phase digital transformation: replacing legacy and acquired systems with one platform (complete), rolling it out across the business (under way), and scaling integrated customer experiences (begun). Without the right technology, he argued, Maersk would end up offering the same siloed logistics as its competitors [4].
 
 ## 2026: From Feared Loss to Record Quarter
 
-Maersk entered 2026 expecting a hard year. <mark>Freight rates had fallen through 2025 as new vessels added capacity.</mark><sup>F9</sup> In the fourth quarter of 2025, Ocean lost $153 million despite 8.0% volume growth [1]. Full-year group EBIT fell to $3.5 billion from $6.5 billion [1].
+Maersk entered 2026 expecting a hard year. Freight rates had fallen through 2025 as new vessels added capacity [1, 12]. In the fourth quarter of 2025, Ocean lost $153 million despite 8.0% volume growth [1]. Full-year group EBIT fell to $3.5 billion from $6.5 billion [1].
 
 On February 5, 2026, Maersk set its guidance based on "the expected overcapacity in the shipping industry and scenarios of a gradual Red Sea reopening in 2026" [1]. It announced it would close about 1,000 of roughly 6,000 corporate positions to save $180 million a year, and launched a $1 billion share buy-back [1].
 
-Then conditions reversed. Conflict broke out in the Middle East during the first quarter [12]. By the second quarter, traffic through the Strait of Hormuz was disrupted and Gulf-bound cargo was being rerouted to other ports and overland [2]. Congestion spread through ports in Europe, the Middle East, South America and West Africa [2]. In the third quarter, a severe typhoon season in Asia pushed peak global port waiting times to 16.6 hours, and spot freight rates measured by the Shanghai Containerised Freight Index rose 46% from the previous quarter [3]. <mark>Maersk's fleet ran at 96% utilisation all year [12, 2, 3]</mark><sup>F10</sup>.
+Then conditions reversed. Conflict broke out in the Middle East during the first quarter [12]. By the second quarter, traffic through the Strait of Hormuz was disrupted and Gulf-bound cargo was being rerouted to other ports and overland [2]. Congestion spread through ports in Europe, the Middle East, South America and West Africa [2]. In the third quarter, a severe typhoon season in Asia pushed peak global port waiting times to 16.6 hours, and spot freight rates measured by the Shanghai Containerised Freight Index rose 46% from the previous quarter [3]. Maersk's vessel utilisation was 96% in each of the first three quarters [12, 2, 3].
 
 Group EBIT went from $340 million in Q1 to $1.6 billion in Q2 and $3.3 billion in Q3 [12, 2, 3]. Maersk raised its full-year guidance on June 29, August 13 and November 5 [2, 3]. (See Exhibit 1.)
 
@@ -60,7 +60,7 @@ The rationale for continued investment was explicit. In August, Clerc wrote:
 
 > "With bottlenecks remaining deeply entrenched, we must continue to invest in critical trade infrastructure and scale, to keep delivering the best possible value to our customers." [2]
 
-Maersk acted on that view. Its capital expenditure guidance was $10.0–11.0 billion for 2025–2026 and the same for 2026–2027 [1, 3]. During 2026 it ordered 34 dual-fuel vessels of 18,600 TEU each for delivery in 2029–2030 [12, 3]. APM Terminals opened a $350 million fully electrified terminal at Suape, Brazil; signed for a terminal in Da Nang, Vietnam, representing more than $1.7 billion of investment; broke ground on a 900,000 TEU terminal in Bangladesh; and committed with a partner to a EUR 1 billion expansion in Bremerhaven, Germany [2, 3, 12]. L&S opened World Gateway II, a 1.1 million square foot facility in Singapore [12].
+Maersk acted on that view. Its capital expenditure guidance was $10.0–11.0 billion for 2025–2026 and the same for 2026–2027 [1, 3]. During 2026 it ordered dual-fuel vessels of 18,600 TEU each for delivery in 2029–2030: 8 in the first quarter and 26 in the third, 34 in all [12, 3]. APM Terminals opened a $350 million fully electrified terminal at Suape, Brazil; signed for a terminal in Da Nang, Vietnam, representing more than $1.7 billion of investment; broke ground on a 900,000 TEU terminal in Bangladesh; and committed with a partner to a EUR 1 billion expansion in Bremerhaven, Germany [2, 3, 12]. L&S opened World Gateway II, a 1.1 million square foot facility in Singapore [12].
 
 Leadership also restructured L&S. From April 1, 2026, its products were regrouped into Landside, Forwarding and Solutions, a change Maersk said "reflects the general product segmentation in the industry and the fundamental differences across logistics products in how they create value for customers" [1, 6].
 
@@ -72,15 +72,15 @@ L&S improved steadily. Its EBIT margin rose from 4.9% in Q4 2025 to 5.1% in Q2 a
 
 But Maersk itself said in February that the segment "is not yet at full potential and further improved performance remains a priority" [1]. According to The Loadstar, Clerc told analysts that day that the margin remained below Maersk's 6% target and that growth had been held back by weak products, mainly middle mile and warehousing [6].
 
-Some of 2026's growth came from the disruption itself. In Q2, "Landside led the growth, supported by landbridge solutions connecting ports across the Gulf region" [2], overland routes that replaced blocked sea lanes. <mark>Integration was proving useful in a crisis.</mark><sup>F11</sup> Whether that business would last once the Strait of Hormuz reopened was unknown.
+Some of 2026's growth came from the disruption itself. In Q2, "Landside led the growth, supported by landbridge solutions connecting ports across the Gulf region" [2], overland routes that replaced blocked sea lanes. Whether that business would last once the Strait of Hormuz reopened was unknown.
 
 ## The Analysts' View
 
 Outside observers disagreed about what Maersk had built.
 
-**The skeptics.** In March 2024, Bernstein judged Maersk's ambition to be the integrator of container logistics flawed [7]. In February 2026, The Loadstar's Gavin van Marle read the L&S reorganisation as a sign that the heavily criticised integrator concept was giving way to a more pragmatic approach, and noted that the previous product grouping had confused customers and analysts [6]. <mark>On this view, 2026 showed that Maersk was still, at heart, a shipping company whose fortunes rose and fell with freight rates.</mark><sup>F12</sup>
+**The skeptics.** In March 2024, Bernstein judged Maersk's ambition to be the integrator of container logistics flawed [7]. In February 2026, The Loadstar's Gavin van Marle read the L&S reorganisation as a sign that the heavily criticised integrator concept was giving way to a more pragmatic approach, and noted that the previous product grouping had confused customers and analysts [6]. These views predate the 2026 windfall. For readers who share them, the year raises a question: was Maersk still, at heart, a shipping company whose fortunes rose and fell with freight rates?
 
-**The supporters.** In April 2026, Jim Frazer of Logistics Viewpoints argued that Maersk had built one of the broadest logistics platforms in the market and that its structure was now credible, with ocean as the anchor rather than something to move away from [5]. But he added that assembling the pieces was the easy part. The hard part was making ocean, terminals, inland transport, warehousing, air and customs work as a single system when disruption struck, so that a ship delay could inform warehouse and trucking decisions automatically [5]. On this view, 2026 was exactly the kind of test the strategy was designed for, and the result would depend on coordination and technology rather than on assets alone.
+**The supporters.** In April 2026, Jim Frazer of Logistics Viewpoints argued that Maersk had built one of the broadest logistics platforms in the market and that its structure was now credible, with ocean as the anchor rather than something to move away from [5]. But he added that assembling the pieces was the easy part. The hard part was making ocean, terminals, inland transport, warehousing, air and customs work as a single system when disruption struck, so that a ship delay could inform warehouse and trucking decisions automatically [5]. For readers who share this view, 2026 raises a different question: did Maersk's network actually behave as one system under disruption?
 
 ## The Choices
 
@@ -89,17 +89,24 @@ Clerc's options were not mutually exclusive, but each carried a cost.
 | Option | Case for | Case against |
 |---|---|---|
 | **Accelerate the integrator**: invest in L&S and complete the digital platform's third phase | Use a strong year to build a steadier business before the next downturn; L&S margins were rising | L&S still below its own target; some 2026 growth depended on the crisis; critics see the commercial risk as too high [7] |
-| **Double down on assets**: more ships, terminals and capacity | Congestion showed infrastructure was scarce; <mark>Terminals was the most consistent performer</mark><sup>F13</sup>; Clerc had argued for "critical trade infrastructure and scale" [2] | Vessels ordered in 2026 arrive in 2029–2030; Maersk itself warned of overcapacity in early 2026 [1, 12] |
+| **Double down on assets**: more ships, terminals and capacity | Congestion showed infrastructure was scarce; Terminals delivered record results in 2025 and steady quarterly EBIT in 2026 [1, 12, 2]; Clerc had argued for "critical trade infrastructure and scale" [2] | Vessels ordered in 2026 arrive in 2029–2030; Maersk itself warned of overcapacity in early 2026 [1, 12] |
 | **Return more capital**: larger buy-backs or dividends | If the windfall is cyclical, shareholders may value cash over new commitments | Could starve the capabilities the strategy depends on |
-| **Hold a buffer**: keep cash in reserve | The swing from February to November showed how fast conditions change | Idle capital; signals caution to investors |
-
-<mark>Each choice also sent a message. Accelerating the integrator would tell employees and customers that the strategy was intact. Doubling down on assets would suggest that scale and infrastructure, not integration, were what had paid off in 2026. Returning cash would imply that leadership saw the windfall as temporary.</mark><sup>F14</sup>
+| **Hold a buffer**: keep cash in reserve | The swing from February to November showed how fast conditions change | Idle capital earns little |
 
 ## An Open Question
 
 As 2026 drew to a close, Clerc faced investors, employees and customers who would all read the year differently. Had the network, terminals and landbridge services that carried Maersk through the crisis vindicated years of transformation? Or had a year in which four-fifths of quarterly profit came from ships confirmed what the critics had said all along?
 
 Before he could decide how to allocate the windfall, Clerc had to decide what story it told.
+
+## Discussion Questions
+
+1. Did 2026 vindicate Maersk's integrator strategy or expose it? Use the segment results in Exhibits 2 and 3 to support your answer.
+2. Rank the four options in "The Choices." Which would you recommend to Clerc, and what would you need to believe about freight rates in 2027–2029 for your choice to be right?
+3. What message would each option send to employees, customers and investors about the strategy Clerc has led since 2019? Does that signal matter as much as the financial return?
+4. In 2025, CFO Patrick Jany described a three-phase digital transformation [4]. What evidence would show that Maersk's services now operate as a single coordinated system under disruption, and what data would you ask management for?
+5. Bernstein and The Loadstar were skeptical; Logistics Viewpoints was supportive. Whose argument does 2026 strengthen, and why?
+6. Should a company whose strategy aims to reduce dependence on a cyclical business use a cyclical windfall to fund that strategy? What are the risks either way?
 
 ---
 
