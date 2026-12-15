@@ -192,6 +192,9 @@ Claude had run a full quality check that flagged 27 issues (highlighted in yello
 | 4:54 PM | Asked whether anything is still missing before submission | "Considering the attached doc and my 2 page write up can you tell me what is still missing. Can I submit." | Claude compared the Assignment Instructions (updated 12/12/2026) and my draft report with the repository. Not ready yet: the report runs to 3 pages (limit 2); the three case documents have not been exported to PDF with the AI methodology disclaimer; the Verification Pledge still records a "clean" 12/14 run; the log has no record of reading READING_A_CASE.md or of the Perplexity final check the report describes; the case-config topic still says "downturn". The repository is already public. |
 | 5:25 PM | Asked Claude to cut the report to two pages, clean up its wording, produce Final Word versions of all documents and archive the markup copies, and recheck the Verification Pledge | "for the write up make the recommended changes… The report is 3 pages; the limit is 2… recheck the verification pledge… do the clean up and update on github and give me a word version… on all the documents end it with Final remove mark up, file those into a new folder as archive." | Report (edited in my own Word file, formatting kept): removed the "Initiative" paragraph (which also removed the unsourced "steadier revenue" claim), one of three "Prompts that worked" and a duplicate date line; tightened four paragraphs and fixed the grammar issues. Rendered: 2 pages. Final Word files (no highlights, no comments) saved in `exports/Final/` for the report, Main Case, Technical Supplement and Additional Sources. Moved both markup folders (`exports/markup/` and `word version for personal review/`) into `archive/`. Claude reviewed the pledge and reported the problems to me rather than editing it. |
 | 5:32 PM | Asked Claude to refresh the Verification Pledge, fix the open items, and add an AI disclaimer to every document | "can you refresh the verification pledge… please fix these items in the supplement… Please add a disclaimer at the top, 'This case study was made with AI collaboration'… can you add this to the verification pledge… Please fix." | Supplement: all † general-knowledge statements replaced with definitions sourced to two newly registered glossaries (World Shipping Council [21], Shapiro [22]) or to Maersk's releases; no † left (VD-006 resolved). Additional Sources: unverified Bernstein 10% target removed (VD-003 closed). AI disclosure added at the top of all four documents with the same wording: "This case study was made with AI collaboration (Claude, Perplexity) and reviewed and verified by the author." Report trimmed by four lines to stay at two pages. Pledge: re-verification note added (I re-checked the Main Case; Perplexity used as a second check), item 3 corrected to one open item, VD-007 listed in the open-items table, attachment pointed to the quality report, typos and the stray "H" removed. Date and signature left for me. |
+| 6:11 PM | Asked for a plain-language explanation of the last changes | "I don't understand what do you mean by this…" | Claude re-explained the glossary sourcing, the removed Bernstein figure, the AI disclaimer, the re-check and the two report versions in plain terms. |
+| 6:12 PM | Asked what remains before submission | "So there is nothing else to do to complete the assignment besides uploading the PDF of the four documents on Canvas right?" | Claude listed the remaining steps: sign and date the pledge, pull then push in GitHub Desktop, make PDFs from `exports/Final/`, test the repository link in a private window, and close this log. |
+| 6:13 PM | Closed the session | "Close AI usage log" | Closing summary added below. |
 
 ### Where AI output was helpful
 
@@ -208,4 +211,23 @@ Claude had run a full quality check that flagged 27 issues (highlighted in yello
 
 ### Closing summary
 
-*(To be added at the end of the session.)*
+**Completed in Session 3 (December 15, 2026):**
+- Applied every finding from the quality check (F1–F27) and my own Word comments: Clerc's join year (1997) and roles (CCO 2015–2017, CEO of Ocean & Logistics from 2019), the labelled $8.5bn calculation, the misattributed $8bn acquisition figure, the "instead of ships" contradiction, "96% all year", and removal of the AI's unsourced interpretations. All yellow highlights removed.
+- Added Clerc's Maersk biography PDF as a source (#20), plus two glossary sources (#21, #22). Source registry now holds 22 sources.
+- Main Case: opening A kept; six discussion questions added; Exhibit 2 shows an estimated Q3 L&S EBIT with the method; protagonist background rebuilt from the bio.
+- Fixed five cross-document inconsistencies I found in my own review (glossary marking, fleet-cap footnote, Question 1 data gap, Bernstein wording, Q1 source note).
+- Trimmed the Additional Sources to 4,894 raw words (~4,050 words) — under the 5,000 limit.
+- Verification debt: VD-001, 003, 004 and 005 removed with their claims; VD-002 and VD-006 verified; only VD-007 (Clerc's earnings-call remark, paraphrased from The Loadstar) remains, disclosed in the pledge.
+- Added the same AI disclosure to the top of all four documents.
+- Two-page report: cut from three pages to two, wording cleaned up, unsourced "steadier revenue" claim removed.
+- Final Word versions of the report and the three case documents saved in `exports/Final/`; markup copies moved to `archive/`.
+- Verification Pledge refreshed (open item listed, attachment path fixed, typos corrected); date and signature left for me.
+- Quality report updated with three addenda covering each correction round.
+
+**Still to do (by me):**
+1. Pull in GitHub Desktop, then sign and date `VERIFICATION_PLEDGE.md`, commit and push.
+2. Make the PDFs from `exports/Final/` (check the report is two pages in Word) and name them as Canvas requires.
+3. Test the public repository link in a private browser window.
+4. Upload the report and case PDFs to Canvas.
+
+**Lessons for next time:** verify with a separate session or person, draft one section at a time with review in between, and gather primary sources (bio, earnings-call transcripts) before drafting.
