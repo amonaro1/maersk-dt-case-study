@@ -114,7 +114,7 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 **Paraphrased views (not quotations):**
 - *Vincent Clerc on the February 5, 2026 earnings call, as reported by Gavin van Marle, The Loadstar [6]:* Maersk knew where L&S had fallen short; its EBIT margin was still below the 6% target, and growth had been modest because of challenged products, mainly middle mile and warehousing. Improving these was the 2026 priority. *The verbatim wording requires the call transcript [8].*
 - *Gavin van Marle, The Loadstar, February 5, 2026 [6]:* the reporter judged that the heavily criticised integrator-of-logistics concept appeared to have given way to a more pragmatic approach, and that the old Managed / Fulfilled / Transported by Maersk grouping had confused customers and analysts.
-- *Bernstein, via The Loadstar, March 8, 2024 [7]:* a search snippet (unverified against the paywalled article) says Bernstein saw Maersk falling short of L&S targets of 10% organic growth and a 6% EBIT margin.
+- *Bernstein, via The Loadstar, March 8, 2024 [7]:* <mark>a search snippet (unverified against the paywalled article) says Bernstein saw Maersk falling short of L&S targets of 10% organic growth and a 6% EBIT margin.</mark><sup>F23</sup>
 
 ### Theme D: Investment and capital allocation
 
@@ -130,7 +130,7 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 
 — Maersk (company statement), November 5, 2026 [3]
 
-**Paraphrased view:** *Bernstein, via The Loadstar, March 8, 2024 [7]:* Maersk had spent more than $8bn on acquisitions since 2020 pursuing its end-to-end logistics strategy.
+<mark>**Paraphrased view:** *Bernstein, via The Loadstar, March 8, 2024 [7]:* Maersk had spent more than $8bn on acquisitions since 2020 pursuing its end-to-end logistics strategy.</mark><sup>F8</sup>
 
 ### Theme E: Cost discipline and organisation
 
@@ -242,7 +242,7 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 | D43 | Aug 13 | 10.5–12.5 | 4.5–6.5 | > 0.0 | +/- 0.7 | [2] |
 | D44 | Nov 5 | 14.0–14.5 | 8.0–8.5 | > 3.0 | +/- 0.3 | [3] |
 
-Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–2027 throughout [1, 3]. A change of 100,000 FFE in volume was worth only +/- $0.01–0.02bn of EBIT in every release. The February EBIT guidance includes about $700m of lower depreciation from extending vessel lives from 20 to 25 years [1].
+Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–2027 throughout [1, 3]. <mark>A change of 100,000 FFE in volume was worth only +/- $0.01–0.02bn of EBIT in every release.</mark><sup>F27</sup> The February EBIT guidance includes about $700m of lower depreciation from extending vessel lives from 20 to 25 years [1].
 
 ### 3d. Capital allocation and organisation
 
@@ -280,9 +280,9 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | D73 | Global orderbook | ~15.1m TEU, ~44% of fleet | end Oct 2026 | [16] (notes) |
 | D74 | Orderbooks: MSC / COSCO / Maersk / CMA CGM | ~3.38m / ~1.87m / ~1.80m / ~1.68m TEU | Nov 2026 | [16] (notes) |
 | D75 | Drewry fleet-growth forecast | 8.8% / 12.1% / 10% | 2027 / 2028 / 2029 | [16] (notes) |
-| D76 | Maersk fleet cap / market share low | ~4.1–4.3m TEU from early 2024 / 13.7% | 2024–2026 | [19] (search snippet; conflicts with D70) |
-| D77 | Forwarder 2025 revenue: DSV / DHL / Kuehne+Nagel | $37.4bn / $35.5bn / $33.8bn | 2025 | [18] (search snippets; unverified) |
-| D78 | DSV forwarder rank | 10th in 2010 → tied first after UTi, Panalpina, Agility GIL and DB Schenker acquisitions | 2010–2026 | [18] (search snippets; unverified) |
+| D76 | Maersk fleet cap / market share low | <mark>~4.1–4.3m TEU from early 2024 / 13.7%</mark><sup>F17</sup> | 2024–2026 | [19] (search snippet; conflicts with D70) |
+| D77 | Forwarder 2025 revenue: DSV / DHL / Kuehne+Nagel | $37.4bn / $35.5bn / $33.8bn | 2025 | <mark>[18] (search snippets; unverified)</mark><sup>F19</sup> |
+| D78 | DSV forwarder rank | 10th in 2010 → tied first after UTi, Panalpina, Agility GIL and DB Schenker acquisitions | 2010–2026 | <mark>[18] (search snippets; unverified)</mark><sup>F19</sup> |
 
 ### 3f. Digital-program indicators (company account, May 2025)
 
@@ -299,7 +299,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | Issue | Handling |
 |---|---|
 | Maersk's Q2 and Q3 releases print the May EBIT guidance as "1.5-1.0"; the February and May releases show –1.5 to 1.0 | –1.5 to 1.0 used |
-| Maersk's Q1 page compares segment EBIT inconsistently (Ocean "down from USD 743m in the previous quarter. Was USD -153 in Q4 2025"); confirmed on the live page December 13, 2026 | Only the Q1 values used, cross-checked with [2] |
+| Maersk's Q1 page compares segment EBIT inconsistently (Ocean "down from USD 743m in the previous quarter. Was USD -153 in Q4 2025"); confirmed on the live page December 13, 2026 | <mark>Only the Q1 values used, cross-checked with [2]</mark><sup>F24</sup> |
 | The Loadstar gives Q4 2024 Ocean profit as about $1.4bn; Maersk gives $1.6bn | Maersk's figure used |
 | The Maritime Executive's search snippet gives February's range as a $1.5bn loss to $1.5bn profit; Maersk says –$1.5bn to +$1.0bn | Maersk's figure used; [14] not used |
 | Bernstein's 10% growth target comes from a search snippet only | Reported as unverified |
@@ -315,7 +315,7 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 |---|---|---|
 | 1998 | Vincent Clerc joins Maersk | [15] |
 | 2015–2019 | Clerc serves as Chief Commercial Officer | [15] |
-| 2016 | Strategy to turn Maersk from a shipping and energy conglomerate into a global logistics group set under CEO Søren Skou | *Unverified — search snippet only (VD-001)* |
+| 2016 | <mark>Strategy to turn Maersk from a shipping and energy conglomerate into a global logistics group set under CEO Søren Skou</mark><sup>F22</sup> | *Unverified — search snippet only (VD-001)* |
 | 2019–2022 | Clerc is CEO of Ocean & Logistics, leading the transformation to become the integrator of container logistics | [15] |
 | 2020 onward | More than $8bn spent on logistics acquisitions | [7] |
 | Jan 2023 | Vincent Clerc becomes CEO of Maersk | [15] |
@@ -385,7 +385,7 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 **[18]** SupplyChain247 / Logistics Management. *Ranking the Top 25 Freight Forwarders: Kuehne+Nagel, DSV Top the List.* 2026, reporting Armstrong & Associates' 2026 ranking. https://www.supplychain247.com/article/ranking-the-top-25-freight-forwarders/dsv. Accessed via search results December 14, 2026. Notes: `sources/industry/armstrong-forwarder-ranking-search-notes-2026.md`.
 *Description:* Largest freight forwarders by revenue and volume, and DSV's acquisition-led growth. Figures taken from search snippets and not yet checked against the full page.
 
-**[19]** The Loadstar. *MSC becomes first carrier to break 20% global market share barrier.* 2026, reporting Alphaliner. https://theloadstar.com/msc-becomes-first-carrier-to-break-20-global-market-share-barrier/. Accessed via search results December 14, 2026. Notes: `sources/industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md`.
+**[19]** The Loadstar. *MSC becomes first carrier to break 20% global market share barrier.* <mark>2026, reporting Alphaliner. https://theloadstar.com/msc-becomes-first-carrier-to-break-20-global-market-share-barrier/</mark><sup>F25</sup>. Accessed via search results December 14, 2026. Notes: `sources/industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md`.
 *Description:* Alphaliner's account of Maersk's deliberate fleet cap and declining market share. Search snippet only; its fleet-cap figure conflicts with [16].
 
 ### Identified but not obtained (not used for any claim)
@@ -398,6 +398,6 @@ Numbers match `sources/Source_Registry.md`. "Accessed" dates are when the source
 
 **[11]** A.P. Moller – Maersk. *Interim Report Q3 2026*, November 5, 2026. https://investor.maersk.com/. *Description:* Segment detail behind [3], including Q3 EBIT for L&S and Terminals.
 
-**[13]** Lloyd's List. *Maersk faces "crunch year" for integrator strategy.* Date and URL not recorded; paywalled. *Description:* Trade-press analysis framing the downturn as a test of the strategy.
+**[13]** Lloyd's List. *Maersk faces "crunch year" for integrator strategy.* <mark>Date and URL not recorded; paywalled.</mark><sup>F26</sup> *Description:* Trade-press analysis framing the downturn as a test of the strategy.
 
 **[14]** The Maritime Executive. *Maersk Predicts Difficult Times for Industry After a Strong Performance in 2025.* February 5, 2026. https://maritime-executive.com/article/maersk-predicts-difficult-times-for-industry-after-a-strong-performance-in. *Description:* Coverage of the February outlook. Its reported guidance range conflicts with Maersk's own figures (see 3g).
