@@ -4,9 +4,10 @@
 
 **Case**: ______Maersk DT Case Study__________
 **Author(s)**: _Anthony Monaro_______________________
-**Date of last clean `/verify-all` run**:12/14/2026_________
+**Date of last clean `/verify-all` run**:12/15/2026_________
 **That run was against a frozen package** (no edits during the check): X yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes X none made
+**Corrections since that run were re-verified by someone who did not make them**: X yes  
+
 **Template version**: 4.5.0
 
 ## The pledge
@@ -31,7 +32,7 @@ noting that the check ran.
 
 3. **Verification debt is zero or disclosed below.** Claims the AI produced from general
 knowledge were logged, then verified, corrected, or removed. Anything still open is
-listed, with why.
+listed, with why. Non still open 
 
 4. **The source base met the minimum gate, and I formed my own view of it.** At least one
 primary source in the protagonist's voice, at least one primary financial source, and
@@ -45,11 +46,11 @@ voices — are acknowledged in the teaching materials rather than left for a rea
 discover.
 
 6. **AI involvement is disclosed.** The package carries the methodology note describing
-which tools were used and how their output was checked.
+which tools were used and how their output was checked. Yes 
 
 7. **A human made every judgment call.** AI drafted and cross-checked. I decided what
 matters, what is true, what is fair, and what ships. Where my experience disagreed with
-the tool, I followed my experience.
+the tool, I followed my experience. YEes
 
 8. **Corrections were re-checked, not assumed.** Where verification findings were fixed,
 the fixes were confirmed against the sources rather than taken on the word of whoever
@@ -69,7 +70,8 @@ the result.
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [12/15/2026 ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
+- [X ] Source Registry (`sources/Source_Registry.md`)
 
 **Signature**: _______Anthony Monaro_________________
+H
