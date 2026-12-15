@@ -101,3 +101,26 @@ Not highlighted: "34 dual-fuel vessels" (8 + 26) is likewise an unlabelled calcu
 - Paraphrased claims from notes-only sources [4]–[7], [16]–[19] were checked against the notes files, not the original articles (except [18], confirmed this session).
 - The three T1 releases copied by Claude were spot-checked against the live pages earlier (13 + 7 passages); not every sentence has been re-verified.
 - No independent verifier has read the documents.
+
+---
+
+## Addendum — correction round, December 15, 2026
+
+**Corrections made by:** Claude (same session that wrote the documents and ran the check above), applying (a) the fixes proposed for F1–F27 and (b) the author's comments and red highlights in the attached Word copy of the Main Case. **Author, verifier and corrector were all the same session; per the kit, these corrections still need a check by someone who did not make them.**
+
+**Author's corrections (Word comments on the Main Case):**
+- The $8.5bn midpoint figure was "not referenced anywhere" → now labelled as calculated, with the arithmetic shown.
+- Clerc joined Maersk in **1997**, not 1998, per his Maersk biography PDF → corrected.
+- He was Chief Commercial Officer **2015–2017**, and CEO of Ocean & Logistics only from **2019** → corrected (Executive Vice President from 2017 added).
+- Source for these: the CEO biography PDF, now added as source **[20]** (`sources/other/maersk-vincent-clerc-bio.pdf`). Maersk's web profile [15] gives the older dates; the conflict is recorded in the Additional Sources (3f) and the author chose [20].
+- F4 wording replaced by the author's edit ("what the year proved about his strategy").
+
+**Re-check after corrections (same session):**
+- 33 of 33 targeted fixes confirmed present, with the old wording gone; 0 highlights remain.
+- 42 quoted spans: all quotations trace word for word to the six verbatim sources (the 3 unmatched items are a section title, a label and an article title).
+- 432 figures re-traced: no figure contradicts its cited source; the unmatched items are labelled calculations, list numbers, date fragments and the discrepancy table's own descriptions.
+- New content added in this round: one quotation from the CEO bio, his career and education from the bio, 6 discussion questions, and analyst-question framing (F12). Every added factual statement cites [20], [15], [5], [12] or [3].
+- Word counts (raw / words only): Additional Sources 4859 / 4019; Main Case 2438 / 2291; Supplement 1328 / 1188. All within the assignment ranges on either count.
+- Verification debt: VD-001, VD-004 and VD-005 removed with their claims; VD-002 verified; VD-003, VD-006 and VD-007 remain (all labelled in the text).
+
+**Still not done:** independent re-verification; earnings-call transcript for VD-007.

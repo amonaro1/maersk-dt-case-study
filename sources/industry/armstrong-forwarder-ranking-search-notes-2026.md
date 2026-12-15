@@ -5,7 +5,7 @@ date_published: 2026 (A&A list updated 2026-07-22 per GoFreight)
 url: https://www.supplychain247.com/article/ranking-the-top-25-freight-forwarders/dsv
 accessed: 2026-12-14
 retrieved_by: Claude, web-search result snippets only (pages not opened)
-processing: SEARCH-DERIVED NOTES — figures from search snippets; not checked against the full page. Treat as unverified until checked.
+processing: NOTES — figures first taken from search snippets; on 2026-12-14 all seven figures/claims below were found on the SupplyChain247 page in the built-in browser.
 independence: INDEPENDENT — logistics trade media reporting a consultancy ranking
 ---
 

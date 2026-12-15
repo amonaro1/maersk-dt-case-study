@@ -6,13 +6,14 @@
 # a source or correction before publication.
 #
 # Statuses: unverified | verified | removed | flagged
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 items:
   - id: VD-001
     claim: "Maersk's transformation strategy began in 2016 under CEO Søren Skou (shipping/energy conglomerate to global logistics group)"
     document: "Main Case (The Integrator Bet); Additional Sources (Exhibit 9)"
     source_needed: "Annual report or dated article; currently a Lloyd's List search-result snippet only"
-    status: unverified
+    status: removed
+    resolution: "2016/Skou timeline entry removed from the Additional Sources on 2026-12-15; no other document makes the claim"
     date_added: "2026-12-13"
   - id: VD-002
     claim: "Vincent Clerc became CEO in January 2023"
@@ -31,13 +32,15 @@ items:
     claim: "Patrick Jany was succeeded as CFO from 1 January 2026"
     document: "Additional Sources (Exhibit 6); Main Case calls him 'then-CFO'"
     source_needed: "Maersk announcement of CFO change"
-    status: unverified
+    status: removed
+    resolution: "\"former CFO\" wording removed 2026-12-15; documents now say \"CFO at the time of the interview\""
     date_added: "2026-12-13"
   - id: VD-005
     claim: "Gemini is Maersk's vessel-sharing cooperation with another carrier (partner not named in registered sources)"
     document: "Technical Supplement (Section 4)"
     source_needed: "Maersk release on the Gemini Cooperation"
-    status: unverified
+    status: removed
+    resolution: "Gemini no longer mentioned in any document after the 2026-12-14 Supplement redraft"
     date_added: "2026-12-13"
   - id: VD-006
     claim: "Industry definitions and mechanics marked † (fixed-cost economics, disruption absorbing capacity, TEU/FFE, spot vs contract, SCFI, bunker surcharges, underlying EBIT, forwarder competition)"
