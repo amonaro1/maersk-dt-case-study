@@ -120,6 +120,8 @@ Claude had drafted all three required documents and logged seven unverified clai
 | 4:26 PM | Asked whether the uploaded guides matched the repo | "is the content the same for each?" | Claude confirmed each upload was identical to the repo copy, and explained how the four guides differ from each other (one per tool). No files changed. |
 | 7:24 PM | Ran all quality checks and asked for flagged items to be highlighted in yellow | "Please run all quality checks on my case study. Check every factual claim against the sources in sources/, flag any quotes or statistics you cannot trace back to a named source, and identify anything that may be AI-generated rather than sourced. - make sure to high light in yellow so I can see them" | Claude froze the documents (word counts and checksums), then checked: 45 quoted spans traced to source files (all 27 block quotations and 15 inline spans matched word for word); 427 figures checked against their cited sources (none contradicted); 8 calculations recomputed (all correct); 16 URLs opened (all load); every uncited sentence reviewed by hand. Found 27 issues (F1–F27), written up in `verification-reports/Quality_Report_2026-12-14.md`, and highlighted 41 passages in yellow across the three documents. A script confirmed that removing the highlight tags restores the checked text exactly. Author and verifier were the same session. |
 | 7:37 PM | Asked for the highlighted documents in Word or PDF so I can mark them up | "can you turn these into a word or pdf so I can mark it up too?" | Claude converted the three case documents and the quality report to Word (.docx) in `exports/markup/`, keeping the flagged passages as real Word yellow highlights (Home → Text Highlight Color, so they can be cleared in Word) with the F# finding numbers as superscripts. Rendered every file to check layout: Main Case 6 pages, Supplement 4, Additional Sources 18, Quality Report 7. |
+| 9:10 PM | Asked where the F4 phrase came from | "where do I find this? is there a link to the source this came from - the strategy he had spent most of the past seven years building F4" | Claude explained that the phrase is not in any source: it was Claude's inference from Maersk's profile of Clerc (source #15: CEO of Ocean & Logistics 2019–2022, Group CEO from January 2023), with "seven years" calculated and "building" Claude's own word. Claude gave the source link and proposed sourced wording. |
+| 9:16 PM (my own work, outside Claude) | Reviewed the Word copies, edited one passage, filled in the Verification Pledge, and pushed from GitHub Desktop | — | In the Word copy of the Main Case I replaced F4 with "what the year proved about his strategy." I added the Word files in a folder "word version for personal review", a copy of the quality report at the repository root, and filled in `VERIFICATION_PLEDGE.md`. |
 
 ### Where AI output was helpful
 
@@ -143,6 +145,52 @@ Claude had drafted all three required documents and logged seven unverified clai
 - **Verification debt cleared:** VD-002 (Clerc became CEO in January 2023) is now confirmed by Maersk's executive profile [15].
 - **Background details left out on purpose:** nationality, birth year and education appear only in search snippets of a bio PDF the browser could not open, and sources disagree on whether he joined in 1997 or 1998. The case uses only what the official profile page states (since 1998).
 - **Clerc's quotes are prepared statements:** the document now says so explicitly, so readers do not mistake them for interview answers.
+
+### Closing summary
+
+*(Written at the start of Session 3, December 15, 2026, because Session 2 ended without a closing entry.)*
+
+**Completed:** redrafted all three documents to the assignment's required elements (Additional Sources with themed quotes, data table, timeline and annotated bibliography; Main Case with protagonist background, decision-based opening, perspectives, tradeoffs and open ending; Technical Supplement with market size, competitors, technology concepts and glossary); added 5 sources (#15 Clerc profile, #16–#19 industry and competitor data); ran a full quality check (27 findings, F1–F27, highlighted in yellow and written up in `verification-reports/Quality_Report_2026-12-14.md`); produced Word copies for markup. I fixed F4 myself in Word and filled in the Verification Pledge.
+
+**Not done / carried over:**
+- Findings F1–F3 and F5–F27 not yet fixed; yellow highlights still in the documents.
+- My F4 edit exists only in the Word copy; the Main Case markdown file still has the old wording.
+- Main Case opening choice (A/B/C) and the 4–6 discussion questions are still open.
+- The Additional Sources may exceed 5,000 words depending on how it is counted.
+- No independent verification yet; disclaimers and PDF export not done.
+
+**Next:** fix the findings, apply my F4 edit, settle the opening and add discussion questions, trim the Additional Sources, then run an independent check before export.
+
+---
+
+## Session 3 — Tuesday, December 15, 2026, 12:39 PM ET
+
+### Where we left off last session
+
+Claude had run a full quality check that flagged 27 issues (highlighted in yellow); I reviewed the Word copies, fixed F4 myself and filled in the Verification Pledge, but the remaining fixes had not been made.
+
+### Plan for today
+
+*(Proposed by Claude from last session's carry-over; to be confirmed.)*
+- Carry my F4 edit from the Word copy into the Main Case file.
+- Decide on and fix findings F1–F3 and F5–F27, then remove the yellow highlights.
+- Choose the Main Case opening (A/B/C) and add 4–6 discussion questions.
+- Trim the Additional Sources safely under 5,000 words.
+- Have the corrected documents checked independently (fresh session), then add AI disclaimers and export PDFs.
+
+### Actions taken
+
+| Time (ET) | Action | Key prompt | Result |
+|-----------|--------|------------|--------|
+| 12:39 PM | Started Session 3 and this entry | Standard session-start logging prompt | Claude pulled my overnight commit from GitHub and compared my Word copies with the originals: the only wording change is my F4 edit in the Main Case; the Supplement and Additional Sources copies have no wording changes. The root copy of the quality report is identical to the one in `verification-reports/`. Claude added the missing Session 2 closing summary and opened this entry. |
+
+### Where AI output was helpful
+
+*(To be filled in as we work.)*
+
+### Corrections and verification notes
+
+- **Verification Pledge needs a second look (raised by Claude):** the pledge I filled in says the last *clean* `/verify-all` run was 12/14/2026. That run was not clean (27 findings, none fixed yet) and was done by the same session that wrote the documents, which the kit says does not count as the publication check. I should update the pledge after the fixes are independently re-verified.
 
 ### Closing summary
 
