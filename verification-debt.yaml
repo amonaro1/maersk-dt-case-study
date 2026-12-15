@@ -26,7 +26,8 @@ items:
     claim: "Bernstein said Maersk was below L&S targets of 10% organic growth and 6% EBIT margin"
     document: "Additional Sources (Exhibits 4, 8)"
     source_needed: "Full text of Loadstar 2024-03-08 article (paywalled) or Bernstein note"
-    status: flagged
+    status: removed
+    resolution: "Unverified 10% growth target removed from the Additional Sources on 2026-12-15; the 6% margin target remains, sourced to The Loadstar [6]"
     date_added: "2026-12-13"
   - id: VD-004
     claim: "Patrick Jany was succeeded as CFO from 1 January 2026"
@@ -46,7 +47,8 @@ items:
     claim: "Industry definitions and mechanics marked † (fixed-cost economics, disruption absorbing capacity, TEU/FFE, spot vs contract, SCFI, bunker surcharges, underlying EBIT, forwarder competition)"
     document: "Technical Supplement"
     source_needed: "Industry glossary or textbook source (e.g., UNCTAD Review of Maritime Transport)"
-    status: unverified
+    status: verified
+    resolution: "2026-12-15: glossary definitions now cite the World Shipping Council [21] and Shapiro [22] glossaries or Maersk releases [1], [3], [18]; the two general-knowledge sentences were rewritten from sources or removed; no † statements remain"
     date_added: "2026-12-13"
   - id: VD-007
     claim: "Clerc told analysts on 2026-02-05 that L&S margin was below the 6% target and growth held back by middle mile and warehousing"

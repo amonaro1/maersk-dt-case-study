@@ -136,3 +136,11 @@ Five issues raised by the author and fixed (same session; re-checked by script, 
 5. **Q1 Ocean source note** corrected: Maersk's page labels $743m as "the previous quarter," but the previous quarter (Q4 2025) was –$153m, so $743m is probably Q1 2025 (unconfirmed; not used). Updated in Additional Sources 3f and the Source Registry.
 
 Re-check: 38 quotations still trace word for word; no glossary row carries both † and a citation; "commercial risk" no longer appears outside article titles; word counts Main Case ~2,370, Supplement ~1,190, Additional Sources 4,915 raw / ~4,070 words, all within range.
+
+## Addendum 3 — open items closed and AI disclosure added, December 15, 2026
+
+- **VD-006 (general-knowledge definitions) resolved:** every † statement in the Technical Supplement was replaced. Definitions now cite the World Shipping Council glossary [21], the Shapiro logistics glossary [22], or how Maersk's own releases use the term [1], [3], [18]. The two general-knowledge sentences were rewritten from sources or removed; the "drayage" entry was dropped. No † marks remain.
+- **VD-003 (Bernstein 10% target) resolved by removal:** the unverified 10% growth target was removed from the Additional Sources; the 6% margin target remains, sourced to The Loadstar [6].
+- **VD-007 remains open and is disclosed** in the Verification Pledge: Clerc's earnings-call remark is paraphrased from The Loadstar because the transcript was not obtained.
+- **AI disclosure added** at the top of the Main Case, Technical Supplement, Additional Sources and the two-page report, with identical wording.
+- Re-check: 38 quotations trace word for word; every source cited in the Supplement has a bibliography entry; word counts Main Case ~2,390, Supplement ~1,220, Additional Sources 4,894 raw / ~4,050 words; the report still renders at two pages.

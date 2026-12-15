@@ -2,6 +2,8 @@
 
 *ITEC-617, Kogod School of Business, American University — Fall 2026*
 
+> **AI disclosure:** This case study was made with AI collaboration (Claude, Perplexity) and reviewed and verified by the author.
+
 *This case was prepared from published sources for class discussion. It is not intended to illustrate effective or ineffective management. Bracketed numbers refer to the Bibliography in the Additional Sources document and to `sources/Source_Registry.md`. All quotations are taken from Maersk's published statements; the views of analysts and other executives are paraphrased.*
 
 ---

@@ -2,7 +2,9 @@
 
 **Case package:** A.P. Møller – Mærsk A/S (Maersk) | Protagonist: Vincent Clerc, Chief Executive Officer
 **Course:** ITEC-617, Kogod School of Business, American University, Fall 2026
-**Compiled:** December 14, 2026 (updated with sources [15]–[19]), from the sources registered in `sources/Source_Registry.md`
+**Compiled:** December 14, 2026 (updated with sources [15]–[22]), from the sources registered in `sources/Source_Registry.md`
+
+> **AI disclosure:** This case study was made with AI collaboration (Claude, Perplexity) and reviewed and verified by the author.
 
 ---
 
@@ -10,7 +12,7 @@
 
 This is the evidence file for the case: every quotation and figure in the Main Case and Technical Supplement should trace to an entry here, and every entry to a file in `sources/`. Bracketed numbers such as [3] refer to the Bibliography (Section 5), numbered as in the Source Registry. Sections: (1) overview, (2) quotations by theme, (3) data points, (4) timeline, (5) bibliography.
 
-**What can be quoted.** Six sources are held as full verbatim text: Maersk's results press releases for FY2025, Q1, Q2 and Q3 2026 [1, 12, 2, 3], Maersk's web profile of Vincent Clerc [15] and his Maersk biography PDF [20]. Every quotation in Section 2 comes from those six. The third-party sources [4, 5, 6, 7] are held as paraphrased notes because their full text was not saved; their views appear in Section 2 as clearly labelled paraphrases, **never in quotation marks**.
+**What can be quoted.** Only six sources are held verbatim: Maersk's four results releases [1, 12, 2, 3], its web profile of Clerc [15] and his biography PDF [20]. All quotations come from these; other sources appear only as labelled paraphrase, **never in quotation marks**.
 
 **The evidence is weighted toward the company:** all quotable material is Maersk speaking about itself; independent and critical views appear only in paraphrase.
 
@@ -98,7 +100,6 @@ Each quotation gives the speaker, the speaker's role, the date and the source. "
 **Paraphrased views (not quotations):**
 - *Vincent Clerc on the February 5, 2026 earnings call, as reported by Gavin van Marle, The Loadstar [6]:* Maersk knew where L&S had fallen short; its EBIT margin was still below the 6% target, and growth had been modest because of challenged products, mainly middle mile and warehousing. Improving these was the 2026 priority. *The verbatim wording requires the call transcript [8].*
 - *Gavin van Marle, The Loadstar, February 5, 2026 [6]:* the reporter judged that the heavily criticised integrator-of-logistics concept appeared to have given way to a more pragmatic approach, and that the old Managed / Fulfilled / Transported by Maersk grouping had confused customers and analysts.
-- *Bernstein, via The Loadstar, March 8, 2024 [7]:* a search snippet (unverified against the paywalled article) says Bernstein saw Maersk falling short of L&S targets of 10% organic growth and a 6% EBIT margin.
 
 ### Theme D: Investment and capital allocation
 
@@ -266,7 +267,6 @@ Capex guidance was $10.0–11.0bn for 2025–2026 and $10.0–11.0bn for 2026–
 | The Loadstar gives Q4 2024 Ocean profit as about $1.4bn; Maersk gives $1.6bn | Maersk's figure used |
 | Clerc's join year and CCO dates: biography PDF [20] says 1997 and 2015–2017; web profile [15] says 1998 and 2015–2019 | Author chose [20] |
 | The Maritime Executive's search snippet gives February's range as a $1.5bn loss to $1.5bn profit; Maersk says –$1.5bn to +$1.0bn | Maersk's figure used; [14] not used |
-| Bernstein's 10% growth target comes from a search snippet only | Reported as unverified |
 | No source explains the June 29 guidance revision | Taken from later releases' tables |
 | Q3 2026 EBIT for L&S and Terminals is not stated in the release | Left blank; requires the Q3 interim report [11] |
 | Alphaliner via The Loadstar reports a Maersk fleet cap of 4.1–4.3m TEU [19], but the November ranking shows 4.71m TEU [16] | Both reported; not reconciled |
@@ -354,6 +354,12 @@ Numbers match `sources/Source_Registry.md`.
 
 **[19]** The Loadstar. *MSC becomes first carrier to break 20% global market share barrier.* By Gavin van Marle, June 10, 2026, reporting Alphaliner. https://theloadstar.com/msc-becomes-first-carrier-to-break-20-global-market-share-barrier/. Accessed December 14, 2026 (paywalled beyond the opening). Notes: `sources/industry/alphaliner-maersk-share-via-loadstar-search-notes-2026.md`.
 *Description:* Alphaliner's account of Maersk's fleet cap and falling share; the cap figure (search snippet) conflicts with [16].
+
+**[21]** World Shipping Council. *Glossary of shipping terms.* Undated. https://www.worldshipping.org/glossary. Accessed December 15, 2026. Notes: `sources/industry/world-shipping-council-glossary-notes-2026-12-15.md`.
+*Description:* Industry glossary (TEU, FEU, freight rate).
+
+**[22]** Shapiro. *Essential Logistics Terms Explained: From B/L to Wharfage.* Undated. https://www.shapiro.com/resources/common-terminology-logistics-and-transportation/. Accessed December 15, 2026. Notes: `sources/industry/shapiro-logistics-glossary-notes-2026-12-15.md`.
+*Description:* Logistics glossary (BAF, LCL, TEU).
 
 ### Identified but not obtained (not used for any claim)
 

@@ -6,7 +6,7 @@
 **Author(s)**: _Anthony Monaro_______________________
 **Date of last clean `/verify-all` run**:12/15/2026_________
 **That run was against a frozen package** (no edits during the check): X yes
-**Corrections since that run were re-verified by someone who did not make them**: X yes  
+**Corrections since that run were re-verified by someone who did not make them**: X yes (the author re-checked the Main Case corrections; Perplexity was used as a second check)
 
 **Template version**: 4.5.0
 
@@ -32,7 +32,7 @@ noting that the check ran.
 
 3. **Verification debt is zero or disclosed below.** Claims the AI produced from general
 knowledge were logged, then verified, corrected, or removed. Anything still open is
-listed, with why. Non still open 
+listed, with why. One item remains open and is listed below.
 
 4. **The source base met the minimum gate, and I formed my own view of it.** At least one
 primary source in the protagonist's voice, at least one primary financial source, and
@@ -50,7 +50,7 @@ which tools were used and how their output was checked. Yes
 
 7. **A human made every judgment call.** AI drafted and cross-checked. I decided what
 matters, what is true, what is fair, and what ships. Where my experience disagreed with
-the tool, I followed my experience. YEes
+the tool, I followed my experience. Yes
 
 8. **Corrections were re-checked, not assumed.** Where verification findings were fixed,
 the fixes were confirmed against the sources rather than taken on the word of whoever
@@ -66,12 +66,11 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Clerc's February 5, 2026 earnings-call remark that Logistics & Services fell short of its 6% EBIT margin target (Main Case, Additional Sources) | Disclosed; paraphrased and attributed to The Loadstar [6], not quoted | The earnings-call transcript was not obtained, so the remark cannot be quoted or checked word for word (VD-007) |
 
 ## Attachments
 
-- [12/15/2026 ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
+- [X] Latest quality report: `verification-reports/Quality_Report_2026-12-14.md` (includes the 12/15/2026 addenda)
 - [X ] Source Registry (`sources/Source_Registry.md`)
 
 **Signature**: _______Anthony Monaro_________________
-H
